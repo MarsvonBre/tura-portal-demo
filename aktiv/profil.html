@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mein Profil · TURA Bremen</title>
+<meta name="robots" content="noindex, nofollow"><link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/p/profil.css">
+<link rel="stylesheet" href="../assets/css/shared/mobilmenue.css">
+<link rel="stylesheet" href="../assets/css/shared/benachrichtigungen.css">
+<link rel="stylesheet" href="../assets/css/shared/mobil.css">
+<link rel="stylesheet" href="../assets/css/shared/layout.css">
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body class="font-body-md text-on-surface antialiased" data-base="/">
+<header class="tb-head" data-area="M"><div class="tb-in">
+<a class="tb-brand" href="./dashboard.html"><img class="tb-logo" src="../assets/img/logo-tura.png" alt="Wappen TURA Spielleute-Orchester Bremen" width="80" height="122"><span class="tb-name">TURA Bremen<small>Mitgliederbereich</small></span></a>
+<nav class="tb-nav" aria-label="Hauptmenü"><a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a></nav>
+<div class="tb-tools">
+<button type="button" class="tb-ic" aria-label="Benachrichtigungen" aria-haspopup="true" data-dh0=""><span class="material-symbols-outlined">notifications</span><span class="pop-badge">9+</span></button>
+<a class="tb-ic" href="./profil.html" title="Profil bearbeiten" aria-label="Profil bearbeiten" aria-current="page"><span class="material-symbols-outlined">account_circle</span></a>
+<form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="50b479014150b299764fa73197b60b4a947091f7610bf7359692744a5cd88bb9"><button type="submit" class="tb-ic tb-out" title="Abmelden" aria-label="Abmelden"><span class="material-symbols-outlined">logout</span></button></form><button type="button" class="tb-burger" aria-label="Menü" aria-expanded="false" data-dh1=""><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div><div class="tb-mob" hidden="">
+<a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><h6>Konto</h6><a href="./profil.html">Profil bearbeiten</a><form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="50b479014150b299764fa73197b60b4a947091f7610bf7359692744a5cd88bb9"><button type="submit" class="tb-red" title="Abmelden" aria-label="Abmelden">Abmelden</button></form></div></header>
+<div class="tb-main">
+<div class="tb-page tb-profile">
+<aside class="tb-profile-side">
+<h1 class="tb-h1">Mein Profil</h1>
+<p class="tb-sub">Ihre Angaben für Noten, Besetzung und Benachrichtigungen. Sichtbar für den Vorstand und die Verwaltung.</p>
+<div class="tb-infocard"><span class="material-symbols-outlined">badge</span><div><span>Benutzername</span><b>eva.schulz</b></div></div>
+<div class="tb-infocard"><span class="material-symbols-outlined">verified_user</span><div><span>Rollen</span><b>Mitglied</b></div></div>
+<div class="tb-infocard"><span class="material-symbols-outlined">calendar_today</span><div><span>Mitglied seit</span><b>noch nicht angegeben</b></div></div>
+</aside>
+
+<form class="tb-panel tb-profile-form" method="post" action="#">
+<input type="hidden" name="_csrf" value="50b479014150b299764fa73197b60b4a947091f7610bf7359692744a5cd88bb9">
+<h2 class="tb-sec">Persönliche Angaben</h2>
+<div class="tb-grid2">
+<div class="tb-field"><label for="first_name">Vorname</label><input id="first_name" name="first_name" value="Eva" required="" autocomplete="given-name"></div>
+<div class="tb-field"><label for="last_name">Nachname</label><input id="last_name" name="last_name" value="Schulz" required="" autocomplete="family-name"></div>
+</div>
+<div class="tb-field"><label for="email">E-Mail</label><input id="email" name="email" type="email" value="" autocomplete="email" placeholder="für Erinnerungen und Mitteilungen" data-dh2=""></div>
+<div class="tb-grid2">
+<div class="tb-field"><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" value="" autocomplete="tel"></div>
+<div class="tb-field"><label for="birth_date">Geburtsdatum</label><input id="birth_date" name="birth_date" type="date" value="" max="2026-10-30"></div>
+</div>
+<div class="tb-field"><label for="address">Adresse</label><textarea id="address" name="address" rows="2" autocomplete="street-address" placeholder="Straße, PLZ Ort"></textarea></div>
+
+<h2 class="tb-sec">Gespielte Instrumente</h2>
+<div class="tb-opts">
+<div class="tb-group-h">Melodie</div><label class="tb-opt"><input type="checkbox" name="instruments[]" value="1" checked="" data-dh3=""><span>Querflöte</span>
+<span class="tb-primary"><input type="radio" name="primary" value="1" checked="" aria-label="Hauptinstrument Querflöte">Haupt</span></label>
+<label class="tb-opt"><input type="checkbox" name="instruments[]" value="2" data-dh4=""><span>Piccolo</span>
+<span class="tb-primary"><input type="radio" name="primary" value="2" aria-label="Hauptinstrument Piccolo" disabled="">Haupt</span></label>
+<label class="tb-opt"><input type="checkbox" name="instruments[]" value="3" data-dh5=""><span>Lyra</span>
+<span class="tb-primary"><input type="radio" name="primary" value="3" aria-label="Hauptinstrument Lyra" disabled="">Haupt</span></label>
+<div class="tb-group-h">Schlagwerk</div><label class="tb-opt"><input type="checkbox" name="instruments[]" value="4" data-dh6=""><span>Kleine Trommel</span>
+<span class="tb-primary"><input type="radio" name="primary" value="4" aria-label="Hauptinstrument Kleine Trommel" disabled="">Haupt</span></label>
+<label class="tb-opt"><input type="checkbox" name="instruments[]" value="5" data-dh7=""><span>Große Trommel</span>
+<span class="tb-primary"><input type="radio" name="primary" value="5" aria-label="Hauptinstrument Große Trommel" disabled="">Haupt</span></label>
+<label class="tb-opt"><input type="checkbox" name="instruments[]" value="6" data-dh8=""><span>Becken</span>
+<span class="tb-primary"><input type="radio" name="primary" value="6" aria-label="Hauptinstrument Becken" disabled="">Haupt</span></label>
+</div>
+<label class="tb-switch"><input type="checkbox" name="filter_own_voices" value="1" checked=""><span>Im Notenarchiv zuerst nur meine Stimmen zeigen</span></label>
+
+<h2 class="tb-sec">Im Verein</h2>
+<div class="tb-grid3">
+<div class="tb-field"><label for="member_status">Status</label><select id="member_status" name="member_status">
+<option value="aktiv" selected="">Aktiv – spiele mit</option>
+<option value="passiv">Passiv – Fördermitglied</option></select></div>
+<div class="tb-field"><label for="march_ability">Marschfähig</label><select id="march_ability" name="march_ability">
+<option value="laenger_30_min" selected="">Ja, länger als 30 Minuten</option><option value="bis_30_min">Ja, bis 30 Minuten</option><option value="nein">Nein</option></select></div>
+<div class="tb-field"><label for="member_since">Mitglied seit</label><input id="member_since" name="member_since" type="date" value="" max="2026-10-30"></div>
+</div>
+
+<h2 class="tb-sec">E-Mail-Benachrichtigungen</h2>
+<p class="tb-hint-sm" id="pf-nomail">Tragen Sie oben eine E-Mail-Adresse ein, um E-Mails zu bekommen. Im Portal (Glocke) sehen Sie alles auch ohne E-Mail.</p>
+<div class="tb-opts" id="pf-notify" style="grid-template-columns: 1fr; opacity: 0.55;">
+<label class="tb-opt"><input type="checkbox" name="notify_reminders" value="1" checked=""><span>Erinnerungen<small>Wenn meine Zu- oder Absage noch fehlt, und am Vortag eines Termins</small></span></label>
+<label class="tb-opt"><input type="checkbox" name="notify_requests" value="1" checked=""><span>Neue Anfragen<small>Wenn eine neue Auftrittsanfrage eingeht und Interesse abgefragt wird</small></span></label>
+<label class="tb-opt"><input type="checkbox" name="notify_news" value="1" checked=""><span>Wichtige Mitteilungen<small>Wenn der Vorstand eine Mitteilung als „wichtig“ veröffentlicht</small></span></label>
+</div>
+
+<h2 class="tb-sec">Sicherheit</h2>
+<div class="tb-row" style="justify-content:space-between">
+<span class="tb-muted">Passwort zuletzt geändert: noch nie</span>
+<a class="tb-btn tb-btn-sec tb-btn-sm" href="./passwort-aendern.html"><span class="material-symbols-outlined">lock_reset</span>Passwort ändern</a>
+</div>
+
+<div class="tb-actionsbar" style="margin:24px -28px -28px;padding:18px 28px">
+<a class="tb-btn tb-btn-sec" href="./profil.html">Änderungen verwerfen</a>
+<button class="tb-btn" type="submit"><span class="material-symbols-outlined">save</span>Änderungen speichern</button>
+</div>
+</form>
+</div>
+<script>
+function pfPrimary(){var boxes=[].slice.call(document.querySelectorAll('input[name="instruments[]"]'));
+  boxes.forEach(function(b){var r=b.closest('label').querySelector('input[name=primary]');r.disabled=!b.checked;if(!b.checked)r.checked=false;});
+  if(!document.querySelector('input[name=primary]:checked')){var f=boxes.find(function(b){return b.checked});if(f)f.closest('label').querySelector('input[name=primary]').checked=true;}}
+function pfMail(){var has=document.getElementById('email').value.trim()!=='';document.getElementById('pf-nomail').hidden=has;
+  document.getElementById('pf-notify').style.opacity=has?'1':'.55';}
+pfPrimary();pfMail();
+</script>
+</div>
+<footer class="tb-foot"><div class="tb-in">
+<div class="tb-fb"><span class="tb-logo-tile"><img class="tb-logo" src="../assets/img/logo-tura.png" alt="Wappen TURA Spielleute-Orchester Bremen" width="80" height="122"></span><div><b>TURA Bremen</b><span>Spielleute-Orchester · Musik verbindet – seit Generationen.</span></div></div>
+<nav aria-label="Rechtliches"><a href="./impressum.html">Impressum</a><a href="./datenschutz.html">Datenschutz</a><a href="./kontakt.html">Kontakt</a></nav>
+<div class="tb-soc" aria-label="Social Media"><a href="https://instagram.com/turabremen" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle></svg></a></div>
+<small>© 2026 TURA Bremen</small></div></footer>
+<div aria-label="Benachrichtigungen" class="pop-panel" hidden="" id="pop-notif" role="dialog">
+<div class="pop-h"><b>Benachrichtigungen</b><button class="pop-link" data-dh9="" type="button">Alle als gelesen markieren</button></div>
+<a class="pop-item unread" href="./kalender__termin-25.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Default-Test</b><span>Sa, 07.11.2026, 19:15 Uhr</span><small>vor 5 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-24.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Listen-Test</b><span>Do, 05.11.2026, 19:15 Uhr</span><small>vor 5 Std.</small></span></a>
+<a class="pop-item unread" href="./notenarchiv__stueck-24.html"><span class="material-symbols-outlined pop-ic">library_music</span><span class="pop-tx"><b>Neue Noten: Mehrspur-Test</b><span>Stimme für Querflöte ist im Notenarchiv.</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-23.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Vereinsfoto Info</b><span>Di, 10.11.2026, 17:00 Uhr</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-22.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Gesamtprobe Test</b><span>So, 08.11.2026, 19:00 Uhr</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./dashboard__mitteilung-4.html"><span class="material-symbols-outlined pop-ic">campaign</span><span class="pop-tx"><b>Neue Mitteilung: Grillfest</b><span>Am Samstag grillen wir.</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./dashboard__mitteilung-3.html"><span class="material-symbols-outlined pop-ic">campaign</span><span class="pop-tx"><b>Wichtig: Probenplan Winter</b><span>Ab Dezember beginnt die Probe am Donnerstag pünktlich um 19:15 Uhr.</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./dashboard__mitteilung-2.html"><span class="material-symbols-outlined pop-ic">campaign</span><span class="pop-tx"><b>Neue Mitteilung: Grillfest</b><span>Am Samstag grillen wir.</span><small>vor 7 Std.</small></span></a>
+</div>
+<script src="../assets/js/shared/benachrichtigungen.js"></script>
+<script src="../assets/js/shared/menue.js"></script>
+<script src="../assets/js/app.js"></script>
+
+
+<script>
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return togglePop('notif',this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh0]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){tbMenu(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh1]'));
+(function(el){if(!el)return;el.addEventListener("input",function(event){var r=(function(event){pfMail()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh2]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){pfPrimary()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh3]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){pfPrimary()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh4]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){pfPrimary()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh5]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){pfPrimary()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh6]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){pfPrimary()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh7]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){pfPrimary()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh8]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){readAll()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh9]'));
+</script>
+
+<div id="demo-bar" role="region" aria-label="Demo">
+ <b>DEMO</b><span>Ansicht:</span>
+ <select id="demo-who" aria-label="Ansicht wechseln">
+  <option value="gast">Besucher (öffentlich)</option><option value="aktiv" selected>Eva – aktives Mitglied</option><option value="passiv">Clara – passives Mitglied</option><option value="admin">Marcel – Admin</option>
+ </select>
+ <a href="../index.html">Übersicht</a>
+</div>
+<div id="demo-toast" role="status" aria-live="polite" hidden></div>
+<style>
+#demo-bar{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483646;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;border-radius:999px;background:#0a1d37;color:#fff;font:600 13px Manrope,system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:calc(100vw - 24px)}
+#demo-bar b{background:#fdd000;color:#0a1d37;border-radius:999px;padding:2px 8px;font-size:11px;letter-spacing:.08em}
+#demo-bar select{font:600 13px Manrope,system-ui,sans-serif;border:0;border-radius:999px;padding:5px 8px;background:#1e3a5f;color:#fff;max-width:52vw}
+#demo-bar a{color:#cfe0f7;text-decoration:underline;white-space:nowrap}
+#demo-bar span{opacity:.75}
+@media (max-width:520px){#demo-bar span{display:none}}
+#demo-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(68px + env(safe-area-inset-bottom,0px));z-index:2147483647;background:#fff;color:#0a1d37;border:2px solid #0a1d37;border-radius:12px;padding:12px 16px;font:600 14px/1.4 Manrope,system-ui,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.25);max-width:min(440px,calc(100vw - 32px));text-align:center}
+</style>
+<script>
+(function(){
+ var MSG='Demo-Ansicht: Hier wird nichts gespeichert. Im echten Portal würde das jetzt ausgeführt.';
+ var t=document.getElementById('demo-toast'),tm;
+ function toast(m){t.textContent=m||MSG;t.hidden=false;clearTimeout(tm);tm=setTimeout(function(){t.hidden=true;},3200);}
+ window.demoToast=toast;
+ window.confirm=function(){return true;};window.alert=function(m){toast(m);};
+ document.getElementById('demo-who').addEventListener('change',function(){location.href='../'+this.value+'/'+(this.value==='gast'?'startseite.html':'dashboard.html');});
+ function isLogin(f){return f.querySelector('#username')&&f.querySelector('#password');}
+ document.addEventListener('submit',function(e){var f=e.target;e.preventDefault();
+   if(isLogin(f)){location.href='../index.html';return;}toast();},true);
+ HTMLFormElement.prototype.submit=function(){if(isLogin(this)){location.href='../index.html';return;}toast();};
+ var of=window.fetch;window.fetch=function(u,o){if(o&&o.method&&o.method.toUpperCase()!=='GET'){toast();return Promise.reject(new Error('Demo – nichts gespeichert'));}return of.apply(this,arguments);};
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo]');if(a){e.preventDefault();toast(a.dataset.demo);}},true);
+})();
+</script>
+</body></html>

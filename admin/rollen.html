@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benutzer &amp; Rollen · TURA Bremen</title>
+<meta name="robots" content="noindex, nofollow"><link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/p/rollen.css">
+<link rel="stylesheet" href="../assets/css/shared/mobilmenue.css">
+<link rel="stylesheet" href="../assets/css/shared/benachrichtigungen.css">
+<link rel="stylesheet" href="../assets/css/shared/mobil.css">
+<link rel="stylesheet" href="../assets/css/shared/layout.css">
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased" data-base="/">
+<header class="tb-head" data-area="A"><div class="tb-in">
+<a class="tb-brand" href="./verwaltung.html"><img class="tb-logo" src="../assets/img/logo-tura.png" alt="Wappen TURA Spielleute-Orchester Bremen" width="80" height="122"><span class="tb-name">TURA Bremen<small>Verwaltung</small></span></a>
+<nav class="tb-nav" aria-label="Hauptmenü"><a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><a href="./verwaltung.html" aria-current="page">Verwaltung</a></nav>
+<div class="tb-tools">
+<button type="button" class="tb-ic" aria-label="Benachrichtigungen" aria-haspopup="true" data-dh0=""><span class="material-symbols-outlined">notifications</span><span class="pop-badge">9+</span></button>
+<a class="tb-ic" href="./profil.html" title="Profil bearbeiten" aria-label="Profil bearbeiten"><span class="material-symbols-outlined">account_circle</span></a>
+<form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><button type="submit" class="tb-ic tb-out" title="Abmelden" aria-label="Abmelden"><span class="material-symbols-outlined">logout</span></button></form><button type="button" class="tb-burger" aria-label="Menü" aria-expanded="false" data-dh1=""><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div><div class="tb-mob" hidden="">
+<a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><a href="./verwaltung.html" aria-current="page">Verwaltung</a><h6>Vereinsarbeit</h6><a href="./verwaltung.html">Übersicht</a><a href="./termine-verwaltung.html">Termine</a><a href="./teilnehmerlisten.html">Teilnehmerlisten</a><a href="./noten-verwaltung.html">Noten</a><a href="./mitteilungen.html">Mitteilungen</a><a href="./social-media.html">Social Media</a><h6>Öffentliche Webseite</h6><a href="./homepage-verwaltung.html">Startseite</a><a href="./ueber-uns-verwaltung.html">Über uns</a><a href="./instrumente-verwaltung.html">Anfängerkurs</a><a href="./fusszeile-verwaltung.html">Fußzeile &amp; Kontakt</a><a href="./kontaktanfragen.html">Nachrichten</a><h6>System</h6><a href="./rollen.html" aria-current="page">Benutzer &amp; Rollen</a><a href="./email-versand.html">E-Mail-Versand</a><h6>Konto</h6><a href="./profil.html">Profil bearbeiten</a><form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><button type="submit" class="tb-red" title="Abmelden" aria-label="Abmelden">Abmelden</button></form></div></header>
+<div class="tb-adm">
+<aside class="tb-side" aria-label="Verwaltung">
+<div class="tb-side-h">Vereinsarbeit</div><a href="./verwaltung.html"><span class="material-symbols-outlined">dashboard</span><span>Übersicht</span></a><a href="./termine-verwaltung.html"><span class="material-symbols-outlined">event</span><span>Termine</span></a><a href="./teilnehmerlisten.html"><span class="material-symbols-outlined">group_add</span><span>Teilnehmerlisten</span></a><a href="./noten-verwaltung.html"><span class="material-symbols-outlined">library_music</span><span>Noten</span></a><a href="./mitteilungen.html"><span class="material-symbols-outlined">campaign</span><span>Mitteilungen</span></a><a href="./social-media.html"><span class="material-symbols-outlined">photo_camera</span><span>Social Media</span></a><div class="tb-side-h">Öffentliche Webseite</div><a href="./homepage-verwaltung.html"><span class="material-symbols-outlined">home</span><span>Startseite</span></a><a href="./ueber-uns-verwaltung.html"><span class="material-symbols-outlined">history_edu</span><span>Über uns</span></a><a href="./instrumente-verwaltung.html"><span class="material-symbols-outlined">piano</span><span>Anfängerkurs</span></a><a href="./fusszeile-verwaltung.html"><span class="material-symbols-outlined">contact_mail</span><span>Fußzeile &amp; Kontakt</span></a><a href="./kontaktanfragen.html"><span class="material-symbols-outlined">inbox</span><span>Nachrichten</span></a><div class="tb-side-h">System</div><a href="./rollen.html" aria-current="page"><span class="material-symbols-outlined">admin_panel_settings</span><span>Benutzer &amp; Rollen</span></a><a href="./email-versand.html"><span class="material-symbols-outlined">forward_to_inbox</span><span>E-Mail-Versand</span></a><a href="./dashboard.html" class="tb-back"><span class="material-symbols-outlined">arrow_back</span><span>Zum Mitgliederbereich</span></a></aside>
+<div class="tb-main">
+<div class="tb-page">
+<header class="tb-pagehead">
+<div><span class="tb-kicker">Verwaltung · System</span><h1 class="tb-h1">Benutzer &amp; Rollen</h1>
+<p class="tb-sub">Mitglieder anlegen, Rollen vergeben und Zugänge verwalten. Passwörter sind verschlüsselt gespeichert und für niemanden einsehbar.</p></div>
+<a class="tb-btn" href="./benutzer-neu.html"><span class="material-symbols-outlined">person_add</span>Neues Mitglied</a></header>
+
+<nav class="tb-tabs" aria-label="Benutzer &amp; Rollen">
+<a href="./rollen.html" aria-current="page">Mitglieder</a>
+<a href="./rechte.html">Rechte-Matrix</a>
+</nav>
+
+
+<section class="tb-panel">
+<div class="tb-panel-h">
+<div class="tb-search"><span class="material-symbols-outlined">search</span><input type="search" id="u-search" placeholder="Name oder Benutzername suchen" data-dh2="" aria-label="Mitglied suchen"></div>
+<div class="tb-chips" role="group" aria-label="Filter">
+<button type="button" class="tb-chip" aria-pressed="true" data-f="alle" data-dh3="">Alle (14)</button>
+<button type="button" class="tb-chip" aria-pressed="false" data-f="aktiv" data-dh4="">Aktiv</button>
+<button type="button" class="tb-chip" aria-pressed="false" data-f="passiv" data-dh5="">Passiv</button>
+<button type="button" class="tb-chip" aria-pressed="false" data-f="einmal" data-dh6="">Einmal-Passwort offen</button>
+<button type="button" class="tb-chip" aria-pressed="false" data-f="gesperrt" data-dh7="">Gesperrt</button>
+</div>
+</div>
+<table class="tb-table" id="u-table">
+<thead><tr><th>Mitglied</th><th>Instrument</th><th>Rollen</th><th>Zugang</th><th>Letzte Anmeldung</th><th></th></tr></thead>
+<tbody>
+<tr data-tags="aktiv" data-q="anna becker anna.becker">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">AB</span><div><b>Anna Becker</b><small>anna.becker</small></div></div></td>
+<td data-label="Instrument">Querflöte<div class="tb-badges" style="margin-top:4px"></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-badge">Vorstand</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">vor 1 Std.</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-2.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="passiv" data-q="jonas berg jonas.berg">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">JB</span><div><b>Jonas Berg</b><small>jonas.berg</small></div></div></td>
+<td data-label="Instrument">Piccolo<div class="tb-badges" style="margin-top:4px"><span class="tb-badge tb-badge-grey">Passiv</span></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung"><span class="tb-muted">noch nie</span></td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-11.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="mia frank mia.frank">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">MF</span><div><b>Mia Frank</b><small>mia.frank</small></div></div></td>
+<td data-label="Instrument">Querflöte<div class="tb-badges" style="margin-top:4px"><span class="tb-badge tb-badge-grey">bis 30 Min.</span></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung"><span class="tb-muted">noch nie</span></td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-14.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="greta hahn greta.hahn">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">GH</span><div><b>Greta Hahn</b><small>greta.hahn</small></div></div></td>
+<td data-label="Instrument">Lyra<div class="tb-badges" style="margin-top:4px"></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-badge">Social Media</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">vor 3 Std.</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-8.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="marcel jonas marcel.jonas">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">MJ</span><div><b>Marcel Jonas</b><small>marcel.jonas</small></div></div></td>
+<td data-label="Instrument">Kleine Trommel<div class="tb-badges" style="margin-top:4px"></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-badge tb-badge-red">Admin</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">gerade eben</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-1.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="ida koch ida.koch">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">IK</span><div><b>Ida Koch</b><small>ida.koch</small></div></div></td>
+<td data-label="Instrument">Querflöte<div class="tb-badges" style="margin-top:4px"></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung"><span class="tb-muted">noch nie</span></td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-10.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="ben kraus ben.kraus">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">BK</span><div><b>Ben Kraus</b><small>ben.kraus</small></div></div></td>
+<td data-label="Instrument">Kleine Trommel<div class="tb-badges" style="margin-top:4px"><span class="tb-badge tb-badge-grey">bis 30 Min.</span></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">vor 9 Std.</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-3.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="passiv" data-q="clara lenz clara.lenz">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">CL</span><div><b>Clara Lenz</b><small>clara.lenz</small></div></div></td>
+<td data-label="Instrument">Piccolo<div class="tb-badges" style="margin-top:4px"><span class="tb-badge tb-badge-grey">Passiv</span><span class="tb-badge tb-badge-grey">nicht marschfähig</span></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">gerade eben</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-4.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="dirk maier dirk.maier">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">DM</span><div><b>Dirk Maier</b><small>dirk.maier</small></div></div></td>
+<td data-label="Instrument">Große Trommel<div class="tb-badges" style="margin-top:4px"></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-badge">Terminplaner</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">vor 1 Std.</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-5.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="lars otto lars.otto">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">LO</span><div><b>Lars Otto</b><small>lars.otto</small></div></div></td>
+<td data-label="Instrument">Große Trommel<div class="tb-badges" style="margin-top:4px"></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung"><span class="tb-muted">noch nie</span></td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-13.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="karla roth karla.roth">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">KR</span><div><b>Karla Roth</b><small>karla.roth</small></div></div></td>
+<td data-label="Instrument">Piccolo<div class="tb-badges" style="margin-top:4px"></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung"><span class="tb-muted">noch nie</span></td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-12.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="eva schulz eva.schulz">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">ES</span><div><b>Eva Schulz</b><small>eva.schulz</small></div></div></td>
+<td data-label="Instrument">Querflöte<div class="tb-badges" style="margin-top:4px"></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">gerade eben</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-6.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="hans vogel hans.vogel">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">HV</span><div><b>Hans Vogel</b><small>hans.vogel</small></div></div></td>
+<td data-label="Instrument">Kleine Trommel<div class="tb-badges" style="margin-top:4px"><span class="tb-badge tb-badge-grey">bis 30 Min.</span></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">vor 9 Std.</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-9.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+<tr data-tags="aktiv" data-q="finn wolf finn.wolf">
+<td data-label=""><div class="tb-person"><span class="tb-avatar">FW</span><div><b>Finn Wolf</b><small>finn.wolf</small></div></div></td>
+<td data-label="Instrument">Becken<div class="tb-badges" style="margin-top:4px"><span class="tb-badge tb-badge-grey">nicht marschfähig</span></div></td>
+<td data-label="Rollen"><div class="tb-badges"><span class="tb-muted">Mitglied</span></div></td>
+<td data-label="Zugang"><div class="tb-badges">
+<span class="tb-badge tb-badge-green"><span class="material-symbols-outlined">check</span>Aktiv</span></div></td>
+<td data-label="Letzte Anmeldung">vor 9 Std.</td>
+<td class="tb-td-act" data-label=""><a class="tb-btn tb-btn-sec tb-btn-sm" href="./benutzer-bearbeiten__id-7.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a></td></tr>
+</tbody>
+</table>
+<p class="tb-empty" id="u-none" hidden="">Kein Mitglied gefunden.</p>
+</section>
+</div>
+
+
+<script>
+function uChip(b){document.querySelectorAll('.tb-chip').forEach(function(c){c.setAttribute('aria-pressed',String(c===b))});uFilter();}
+function uFilter(){
+  var q=document.getElementById('u-search').value.trim().toLowerCase();
+  var f=document.querySelector('.tb-chip[aria-pressed="true"]').dataset.f, n=0;
+  document.querySelectorAll('#u-table tbody tr').forEach(function(tr){
+    var ok=(!q||tr.dataset.q.indexOf(q)>-1)&&(f==='alle'||(' '+tr.dataset.tags+' ').indexOf(' '+f+' ')>-1);
+    tr.hidden=!ok; if(ok)n++;
+  });
+  document.getElementById('u-none').hidden=n>0;
+}
+function pwCopy(btn){
+  var t=document.getElementById('pw-msg').value;
+  var done=function(){btn.innerHTML='<span class="material-symbols-outlined">check</span>Kopiert';};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done);}
+  else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();done();}
+}
+</script>
+</div>
+</div>
+<footer class="tb-foot"><div class="tb-in">
+<div class="tb-fb"><span class="tb-logo-tile"><img class="tb-logo" src="../assets/img/logo-tura.png" alt="Wappen TURA Spielleute-Orchester Bremen" width="80" height="122"></span><div><b>TURA Bremen</b><span>Spielleute-Orchester · Musik verbindet – seit Generationen.</span></div></div>
+<nav aria-label="Rechtliches"><a href="./impressum.html">Impressum</a><a href="./datenschutz.html">Datenschutz</a><a href="./kontakt.html">Kontakt</a></nav>
+<div class="tb-soc" aria-label="Social Media"><a href="https://instagram.com/turabremen" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle></svg></a></div>
+<small>© 2026 TURA Bremen</small></div></footer>
+<div aria-label="Benachrichtigungen" class="pop-panel" hidden="" id="pop-notif" role="dialog">
+<div class="pop-h"><b>Benachrichtigungen</b><button class="pop-link" data-dh8="" type="button">Alle als gelesen markieren</button></div>
+<a class="pop-item unread" href="./social-media.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Fotos/Videos: Eva S.</b><span>3 neue Dateien im Eingang</span><small>vor 4 Std.</small></span></a>
+<a class="pop-item unread" href="./social-media.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Fotos/Videos: Eva S.</b><span>3 neue Dateien im Eingang</span><small>vor 4 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-25.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Default-Test</b><span>Sa, 07.11.2026, 19:15 Uhr</span><small>vor 5 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-24.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Listen-Test</b><span>Do, 05.11.2026, 19:15 Uhr</span><small>vor 5 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-23.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Vereinsfoto Info</b><span>Di, 10.11.2026, 17:00 Uhr</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-22.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Gesamtprobe Test</b><span>So, 08.11.2026, 19:00 Uhr</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kontaktanfragen.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Nachricht: Auftrittsanfrage</b><span>Schützenverein Lesum – Schützenfest am 13.06.2027, Umzug 14 Uhr.</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kontaktanfragen.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Nachricht: Mitspielen / Anfängerkurs</b><span>Familie Meier – Instrument: Lyra Alter: 11</span><small>vor 6 Std.</small></span></a>
+</div>
+<script src="../assets/js/shared/benachrichtigungen.js"></script>
+<script src="../assets/js/shared/menue.js"></script>
+<script src="../assets/js/app.js"></script>
+
+
+<script>
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return togglePop('notif',this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh0]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){tbMenu(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh1]'));
+(function(el){if(!el)return;el.addEventListener("input",function(event){var r=(function(event){uFilter()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh2]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){uChip(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh3]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){uChip(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh4]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){uChip(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh5]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){uChip(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh6]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){uChip(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh7]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){readAll()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh8]'));
+</script>
+
+<div id="demo-bar" role="region" aria-label="Demo">
+ <b>DEMO</b><span>Ansicht:</span>
+ <select id="demo-who" aria-label="Ansicht wechseln">
+  <option value="gast">Besucher (öffentlich)</option><option value="aktiv">Eva – aktives Mitglied</option><option value="passiv">Clara – passives Mitglied</option><option value="admin" selected>Marcel – Admin</option>
+ </select>
+ <a href="../index.html">Übersicht</a>
+</div>
+<div id="demo-toast" role="status" aria-live="polite" hidden></div>
+<style>
+#demo-bar{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483646;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;border-radius:999px;background:#0a1d37;color:#fff;font:600 13px Manrope,system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:calc(100vw - 24px)}
+#demo-bar b{background:#fdd000;color:#0a1d37;border-radius:999px;padding:2px 8px;font-size:11px;letter-spacing:.08em}
+#demo-bar select{font:600 13px Manrope,system-ui,sans-serif;border:0;border-radius:999px;padding:5px 8px;background:#1e3a5f;color:#fff;max-width:52vw}
+#demo-bar a{color:#cfe0f7;text-decoration:underline;white-space:nowrap}
+#demo-bar span{opacity:.75}
+@media (max-width:520px){#demo-bar span{display:none}}
+#demo-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(68px + env(safe-area-inset-bottom,0px));z-index:2147483647;background:#fff;color:#0a1d37;border:2px solid #0a1d37;border-radius:12px;padding:12px 16px;font:600 14px/1.4 Manrope,system-ui,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.25);max-width:min(440px,calc(100vw - 32px));text-align:center}
+</style>
+<script>
+(function(){
+ var MSG='Demo-Ansicht: Hier wird nichts gespeichert. Im echten Portal würde das jetzt ausgeführt.';
+ var t=document.getElementById('demo-toast'),tm;
+ function toast(m){t.textContent=m||MSG;t.hidden=false;clearTimeout(tm);tm=setTimeout(function(){t.hidden=true;},3200);}
+ window.demoToast=toast;
+ window.confirm=function(){return true;};window.alert=function(m){toast(m);};
+ document.getElementById('demo-who').addEventListener('change',function(){location.href='../'+this.value+'/'+(this.value==='gast'?'startseite.html':'dashboard.html');});
+ function isLogin(f){return f.querySelector('#username')&&f.querySelector('#password');}
+ document.addEventListener('submit',function(e){var f=e.target;e.preventDefault();
+   if(isLogin(f)){location.href='../index.html';return;}toast();},true);
+ HTMLFormElement.prototype.submit=function(){if(isLogin(this)){location.href='../index.html';return;}toast();};
+ var of=window.fetch;window.fetch=function(u,o){if(o&&o.method&&o.method.toUpperCase()!=='GET'){toast();return Promise.reject(new Error('Demo – nichts gespeichert'));}return of.apply(this,arguments);};
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo]');if(a){e.preventDefault();toast(a.dataset.demo);}},true);
+})();
+</script>
+</body></html>

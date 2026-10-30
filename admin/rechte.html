@@ -1,0 +1,603 @@
+<!DOCTYPE html><html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rechte-Matrix · TURA Bremen</title>
+<meta name="robots" content="noindex, nofollow"><link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/p/rollen.css">
+<link rel="stylesheet" href="../assets/css/shared/mobilmenue.css">
+<link rel="stylesheet" href="../assets/css/shared/benachrichtigungen.css">
+<link rel="stylesheet" href="../assets/css/shared/mobil.css">
+<link rel="stylesheet" href="../assets/css/shared/layout.css">
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased" data-base="/">
+<header class="tb-head" data-area="A"><div class="tb-in">
+<a class="tb-brand" href="./verwaltung.html"><img class="tb-logo" src="../assets/img/logo-tura.png" alt="Wappen TURA Spielleute-Orchester Bremen" width="80" height="122"><span class="tb-name">TURA Bremen<small>Verwaltung</small></span></a>
+<nav class="tb-nav" aria-label="Hauptmenü"><a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><a href="./verwaltung.html" aria-current="page">Verwaltung</a></nav>
+<div class="tb-tools">
+<button type="button" class="tb-ic" aria-label="Benachrichtigungen" aria-haspopup="true" data-dh0=""><span class="material-symbols-outlined">notifications</span><span class="pop-badge">9+</span></button>
+<a class="tb-ic" href="./profil.html" title="Profil bearbeiten" aria-label="Profil bearbeiten"><span class="material-symbols-outlined">account_circle</span></a>
+<form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><button type="submit" class="tb-ic tb-out" title="Abmelden" aria-label="Abmelden"><span class="material-symbols-outlined">logout</span></button></form><button type="button" class="tb-burger" aria-label="Menü" aria-expanded="false" data-dh1=""><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div><div class="tb-mob" hidden="">
+<a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><a href="./verwaltung.html" aria-current="page">Verwaltung</a><h6>Vereinsarbeit</h6><a href="./verwaltung.html">Übersicht</a><a href="./termine-verwaltung.html">Termine</a><a href="./teilnehmerlisten.html">Teilnehmerlisten</a><a href="./noten-verwaltung.html">Noten</a><a href="./mitteilungen.html">Mitteilungen</a><a href="./social-media.html">Social Media</a><h6>Öffentliche Webseite</h6><a href="./homepage-verwaltung.html">Startseite</a><a href="./ueber-uns-verwaltung.html">Über uns</a><a href="./instrumente-verwaltung.html">Anfängerkurs</a><a href="./fusszeile-verwaltung.html">Fußzeile &amp; Kontakt</a><a href="./kontaktanfragen.html">Nachrichten</a><h6>System</h6><a href="./rollen.html" aria-current="page">Benutzer &amp; Rollen</a><a href="./email-versand.html">E-Mail-Versand</a><h6>Konto</h6><a href="./profil.html">Profil bearbeiten</a><form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><button type="submit" class="tb-red" title="Abmelden" aria-label="Abmelden">Abmelden</button></form></div></header>
+<div class="tb-adm">
+<aside class="tb-side" aria-label="Verwaltung">
+<div class="tb-side-h">Vereinsarbeit</div><a href="./verwaltung.html"><span class="material-symbols-outlined">dashboard</span><span>Übersicht</span></a><a href="./termine-verwaltung.html"><span class="material-symbols-outlined">event</span><span>Termine</span></a><a href="./teilnehmerlisten.html"><span class="material-symbols-outlined">group_add</span><span>Teilnehmerlisten</span></a><a href="./noten-verwaltung.html"><span class="material-symbols-outlined">library_music</span><span>Noten</span></a><a href="./mitteilungen.html"><span class="material-symbols-outlined">campaign</span><span>Mitteilungen</span></a><a href="./social-media.html"><span class="material-symbols-outlined">photo_camera</span><span>Social Media</span></a><div class="tb-side-h">Öffentliche Webseite</div><a href="./homepage-verwaltung.html"><span class="material-symbols-outlined">home</span><span>Startseite</span></a><a href="./ueber-uns-verwaltung.html"><span class="material-symbols-outlined">history_edu</span><span>Über uns</span></a><a href="./instrumente-verwaltung.html"><span class="material-symbols-outlined">piano</span><span>Anfängerkurs</span></a><a href="./fusszeile-verwaltung.html"><span class="material-symbols-outlined">contact_mail</span><span>Fußzeile &amp; Kontakt</span></a><a href="./kontaktanfragen.html"><span class="material-symbols-outlined">inbox</span><span>Nachrichten</span></a><div class="tb-side-h">System</div><a href="./rollen.html" aria-current="page"><span class="material-symbols-outlined">admin_panel_settings</span><span>Benutzer &amp; Rollen</span></a><a href="./email-versand.html"><span class="material-symbols-outlined">forward_to_inbox</span><span>E-Mail-Versand</span></a><a href="./dashboard.html" class="tb-back"><span class="material-symbols-outlined">arrow_back</span><span>Zum Mitgliederbereich</span></a></aside>
+<div class="tb-main">
+<div class="tb-page">
+<header class="tb-pagehead">
+<div><span class="tb-kicker">Verwaltung · System</span><h1 class="tb-h1">Benutzer &amp; Rollen</h1>
+<p class="tb-sub">Welche Rolle darf was? Hat jemand mehrere Rollen, gilt je Bereich die höchste Stufe. Der Admin hat immer vollen Zugriff.</p></div>
+</header>
+<nav class="tb-tabs" aria-label="Benutzer &amp; Rollen">
+<a href="./rollen.html">Mitglieder</a>
+<a href="./rechte.html" aria-current="page">Rechte-Matrix</a>
+</nav>
+
+<form method="post" action="#">
+<input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><section class="tb-panel">
+<div class="tb-panel-h">
+<div class="tb-legend"><span><b>Voll</b> = ansehen und ändern</span><span><b>Lesen</b> = nur ansehen</span><span><b>–</b> = Menüpunkt ausgeblendet</span></div>
+<button class="tb-btn" type="submit"><span class="material-symbols-outlined">save</span>Rechte speichern</button></div>
+<div class="tb-matrix-wrap">
+<table class="tb-matrix">
+<thead><tr><th>Bereich</th><th>Mitglied</th><th>Notenwart</th><th>Terminplaner</th><th>Dirigent</th><th>Kassenwart</th><th>Vorstand</th><th>Social Media</th><th>Admin</th></tr></thead>
+<tbody>
+<tr class="tb-area"><td colspan="9">Mitgliederbereich</td></tr>
+<tr><td>Dashboard, Kalender, Profil<br><small class="tb-muted">alle Mitglieder</small></td>
+<td><select name="perm[1][dashboard]" data-l="full" data-dh2="" disabled="" aria-label="Mitglied: Dashboard, Kalender, Profil">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[2][dashboard]" data-l="full" data-dh3="" disabled="" aria-label="Notenwart: Dashboard, Kalender, Profil">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[3][dashboard]" data-l="full" data-dh4="" disabled="" aria-label="Terminplaner: Dashboard, Kalender, Profil">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[4][dashboard]" data-l="full" data-dh5="" disabled="" aria-label="Dirigent: Dashboard, Kalender, Profil">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[5][dashboard]" data-l="full" data-dh6="" disabled="" aria-label="Kassenwart: Dashboard, Kalender, Profil">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[6][dashboard]" data-l="full" data-dh7="" disabled="" aria-label="Vorstand: Dashboard, Kalender, Profil">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][dashboard]" data-l="full" data-dh8="" disabled="" aria-label="Social Media: Dashboard, Kalender, Profil">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Notenarchiv ansehen und herunterladen<br><small class="tb-muted">alle Mitglieder</small></td>
+<td><select name="perm[1][notenarchiv]" data-l="full" data-dh9="" disabled="" aria-label="Mitglied: Notenarchiv ansehen und herunterladen">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[2][notenarchiv]" data-l="full" data-dh10="" disabled="" aria-label="Notenwart: Notenarchiv ansehen und herunterladen">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[3][notenarchiv]" data-l="full" data-dh11="" disabled="" aria-label="Terminplaner: Notenarchiv ansehen und herunterladen">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[4][notenarchiv]" data-l="full" data-dh12="" disabled="" aria-label="Dirigent: Notenarchiv ansehen und herunterladen">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[5][notenarchiv]" data-l="full" data-dh13="" disabled="" aria-label="Kassenwart: Notenarchiv ansehen und herunterladen">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[6][notenarchiv]" data-l="full" data-dh14="" disabled="" aria-label="Vorstand: Notenarchiv ansehen und herunterladen">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][notenarchiv]" data-l="full" data-dh15="" disabled="" aria-label="Social Media: Notenarchiv ansehen und herunterladen">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Eigene Zu- und Absage<br><small class="tb-muted">alle Mitglieder</small></td>
+<td><select name="perm[1][teilnahme]" data-l="full" data-dh16="" disabled="" aria-label="Mitglied: Eigene Zu- und Absage">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[2][teilnahme]" data-l="full" data-dh17="" disabled="" aria-label="Notenwart: Eigene Zu- und Absage">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[3][teilnahme]" data-l="full" data-dh18="" disabled="" aria-label="Terminplaner: Eigene Zu- und Absage">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[4][teilnahme]" data-l="full" data-dh19="" disabled="" aria-label="Dirigent: Eigene Zu- und Absage">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[5][teilnahme]" data-l="full" data-dh20="" disabled="" aria-label="Kassenwart: Eigene Zu- und Absage">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[6][teilnahme]" data-l="full" data-dh21="" disabled="" aria-label="Vorstand: Eigene Zu- und Absage">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][teilnahme]" data-l="full" data-dh22="" disabled="" aria-label="Social Media: Eigene Zu- und Absage">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Fotos und Videos teilen (hochladen)</td>
+<td><select name="perm[1][medien_upload]" data-l="full" data-dh23="" aria-label="Mitglied: Fotos und Videos teilen (hochladen)">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[2][medien_upload]" data-l="full" data-dh24="" aria-label="Notenwart: Fotos und Videos teilen (hochladen)">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[3][medien_upload]" data-l="full" data-dh25="" aria-label="Terminplaner: Fotos und Videos teilen (hochladen)">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[4][medien_upload]" data-l="full" data-dh26="" aria-label="Dirigent: Fotos und Videos teilen (hochladen)">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[5][medien_upload]" data-l="full" data-dh27="" aria-label="Kassenwart: Fotos und Videos teilen (hochladen)">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[6][medien_upload]" data-l="full" data-dh28="" aria-label="Vorstand: Fotos und Videos teilen (hochladen)">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][medien_upload]" data-l="full" data-dh29="" aria-label="Social Media: Fotos und Videos teilen (hochladen)">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr class="tb-area"><td colspan="9">Vereinsarbeit</td></tr>
+<tr><td>Verwaltung: Übersicht</td>
+<td><select name="perm[1][verwaltung_uebersicht]" data-l="none" data-dh30="" aria-label="Mitglied: Verwaltung: Übersicht">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][verwaltung_uebersicht]" data-l="read" data-dh31="" aria-label="Notenwart: Verwaltung: Übersicht">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][verwaltung_uebersicht]" data-l="read" data-dh32="" aria-label="Terminplaner: Verwaltung: Übersicht">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][verwaltung_uebersicht]" data-l="read" data-dh33="" aria-label="Dirigent: Verwaltung: Übersicht">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][verwaltung_uebersicht]" data-l="none" data-dh34="" aria-label="Kassenwart: Verwaltung: Übersicht">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][verwaltung_uebersicht]" data-l="read" data-dh35="" aria-label="Vorstand: Verwaltung: Übersicht">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[8][verwaltung_uebersicht]" data-l="read" data-dh36="" aria-label="Social Media: Verwaltung: Übersicht">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Termine anlegen und ändern</td>
+<td><select name="perm[1][termine]" data-l="none" data-dh37="" aria-label="Mitglied: Termine anlegen und ändern">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][termine]" data-l="none" data-dh38="" aria-label="Notenwart: Termine anlegen und ändern">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][termine]" data-l="full" data-dh39="" aria-label="Terminplaner: Termine anlegen und ändern">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[4][termine]" data-l="none" data-dh40="" aria-label="Dirigent: Termine anlegen und ändern">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][termine]" data-l="none" data-dh41="" aria-label="Kassenwart: Termine anlegen und ändern">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][termine]" data-l="read" data-dh42="" aria-label="Vorstand: Termine anlegen und ändern">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[8][termine]" data-l="none" data-dh43="" aria-label="Social Media: Termine anlegen und ändern">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Teilnehmerlisten verwalten</td>
+<td><select name="perm[1][teilnehmerlisten]" data-l="none" data-dh44="" aria-label="Mitglied: Teilnehmerlisten verwalten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][teilnehmerlisten]" data-l="none" data-dh45="" aria-label="Notenwart: Teilnehmerlisten verwalten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][teilnehmerlisten]" data-l="full" data-dh46="" aria-label="Terminplaner: Teilnehmerlisten verwalten">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[4][teilnehmerlisten]" data-l="read" data-dh47="" aria-label="Dirigent: Teilnehmerlisten verwalten">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][teilnehmerlisten]" data-l="none" data-dh48="" aria-label="Kassenwart: Teilnehmerlisten verwalten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][teilnehmerlisten]" data-l="read" data-dh49="" aria-label="Vorstand: Teilnehmerlisten verwalten">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[8][teilnehmerlisten]" data-l="none" data-dh50="" aria-label="Social Media: Teilnehmerlisten verwalten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Noten hochladen und verwalten</td>
+<td><select name="perm[1][noten]" data-l="none" data-dh51="" aria-label="Mitglied: Noten hochladen und verwalten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][noten]" data-l="full" data-dh52="" aria-label="Notenwart: Noten hochladen und verwalten">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[3][noten]" data-l="none" data-dh53="" aria-label="Terminplaner: Noten hochladen und verwalten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][noten]" data-l="read" data-dh54="" aria-label="Dirigent: Noten hochladen und verwalten">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][noten]" data-l="none" data-dh55="" aria-label="Kassenwart: Noten hochladen und verwalten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][noten]" data-l="read" data-dh56="" aria-label="Vorstand: Noten hochladen und verwalten">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[8][noten]" data-l="none" data-dh57="" aria-label="Social Media: Noten hochladen und verwalten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Mitteilungen im Dashboard</td>
+<td><select name="perm[1][mitteilungen]" data-l="none" data-dh58="" aria-label="Mitglied: Mitteilungen im Dashboard">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][mitteilungen]" data-l="none" data-dh59="" aria-label="Notenwart: Mitteilungen im Dashboard">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][mitteilungen]" data-l="none" data-dh60="" aria-label="Terminplaner: Mitteilungen im Dashboard">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][mitteilungen]" data-l="none" data-dh61="" aria-label="Dirigent: Mitteilungen im Dashboard">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][mitteilungen]" data-l="none" data-dh62="" aria-label="Kassenwart: Mitteilungen im Dashboard">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][mitteilungen]" data-l="full" data-dh63="" aria-label="Vorstand: Mitteilungen im Dashboard">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][mitteilungen]" data-l="none" data-dh64="" aria-label="Social Media: Mitteilungen im Dashboard">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Social Media: Fotos sichten, Infokarten, Beiträge</td>
+<td><select name="perm[1][social_media]" data-l="none" data-dh65="" aria-label="Mitglied: Social Media: Fotos sichten, Infokarten, Beiträge">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][social_media]" data-l="none" data-dh66="" aria-label="Notenwart: Social Media: Fotos sichten, Infokarten, Beiträge">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][social_media]" data-l="none" data-dh67="" aria-label="Terminplaner: Social Media: Fotos sichten, Infokarten, Beiträge">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][social_media]" data-l="none" data-dh68="" aria-label="Dirigent: Social Media: Fotos sichten, Infokarten, Beiträge">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][social_media]" data-l="none" data-dh69="" aria-label="Kassenwart: Social Media: Fotos sichten, Infokarten, Beiträge">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][social_media]" data-l="read" data-dh70="" aria-label="Vorstand: Social Media: Fotos sichten, Infokarten, Beiträge">
+<option value="none">–  kein Zugriff</option><option value="read" selected="">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[8][social_media]" data-l="full" data-dh71="" aria-label="Social Media: Social Media: Fotos sichten, Infokarten, Beiträge">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr class="tb-area"><td colspan="9">Öffentliche Webseite</td></tr>
+<tr><td>Startseite bearbeiten</td>
+<td><select name="perm[1][startseite]" data-l="none" data-dh72="" aria-label="Mitglied: Startseite bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][startseite]" data-l="none" data-dh73="" aria-label="Notenwart: Startseite bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][startseite]" data-l="none" data-dh74="" aria-label="Terminplaner: Startseite bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][startseite]" data-l="none" data-dh75="" aria-label="Dirigent: Startseite bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][startseite]" data-l="none" data-dh76="" aria-label="Kassenwart: Startseite bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][startseite]" data-l="full" data-dh77="" aria-label="Vorstand: Startseite bearbeiten">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][startseite]" data-l="none" data-dh78="" aria-label="Social Media: Startseite bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Über uns bearbeiten</td>
+<td><select name="perm[1][ueber_uns]" data-l="none" data-dh79="" aria-label="Mitglied: Über uns bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][ueber_uns]" data-l="none" data-dh80="" aria-label="Notenwart: Über uns bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][ueber_uns]" data-l="none" data-dh81="" aria-label="Terminplaner: Über uns bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][ueber_uns]" data-l="none" data-dh82="" aria-label="Dirigent: Über uns bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][ueber_uns]" data-l="none" data-dh83="" aria-label="Kassenwart: Über uns bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][ueber_uns]" data-l="full" data-dh84="" aria-label="Vorstand: Über uns bearbeiten">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][ueber_uns]" data-l="none" data-dh85="" aria-label="Social Media: Über uns bearbeiten">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Anfängerkurs / Instrumente</td>
+<td><select name="perm[1][anfaengerkurs]" data-l="none" data-dh86="" aria-label="Mitglied: Anfängerkurs / Instrumente">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][anfaengerkurs]" data-l="none" data-dh87="" aria-label="Notenwart: Anfängerkurs / Instrumente">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][anfaengerkurs]" data-l="none" data-dh88="" aria-label="Terminplaner: Anfängerkurs / Instrumente">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][anfaengerkurs]" data-l="none" data-dh89="" aria-label="Dirigent: Anfängerkurs / Instrumente">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][anfaengerkurs]" data-l="none" data-dh90="" aria-label="Kassenwart: Anfängerkurs / Instrumente">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][anfaengerkurs]" data-l="full" data-dh91="" aria-label="Vorstand: Anfängerkurs / Instrumente">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][anfaengerkurs]" data-l="none" data-dh92="" aria-label="Social Media: Anfängerkurs / Instrumente">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Fußzeile, Kontakt, Rechtliches</td>
+<td><select name="perm[1][fusszeile]" data-l="none" data-dh93="" aria-label="Mitglied: Fußzeile, Kontakt, Rechtliches">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][fusszeile]" data-l="none" data-dh94="" aria-label="Notenwart: Fußzeile, Kontakt, Rechtliches">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][fusszeile]" data-l="none" data-dh95="" aria-label="Terminplaner: Fußzeile, Kontakt, Rechtliches">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][fusszeile]" data-l="none" data-dh96="" aria-label="Dirigent: Fußzeile, Kontakt, Rechtliches">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][fusszeile]" data-l="none" data-dh97="" aria-label="Kassenwart: Fußzeile, Kontakt, Rechtliches">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][fusszeile]" data-l="full" data-dh98="" aria-label="Vorstand: Fußzeile, Kontakt, Rechtliches">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][fusszeile]" data-l="none" data-dh99="" aria-label="Social Media: Fußzeile, Kontakt, Rechtliches">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr><td>Nachrichten aus dem Kontaktformular</td>
+<td><select name="perm[1][kontaktanfragen]" data-l="none" data-dh100="" aria-label="Mitglied: Nachrichten aus dem Kontaktformular">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][kontaktanfragen]" data-l="none" data-dh101="" aria-label="Notenwart: Nachrichten aus dem Kontaktformular">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][kontaktanfragen]" data-l="none" data-dh102="" aria-label="Terminplaner: Nachrichten aus dem Kontaktformular">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][kontaktanfragen]" data-l="none" data-dh103="" aria-label="Dirigent: Nachrichten aus dem Kontaktformular">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][kontaktanfragen]" data-l="none" data-dh104="" aria-label="Kassenwart: Nachrichten aus dem Kontaktformular">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][kontaktanfragen]" data-l="full" data-dh105="" aria-label="Vorstand: Nachrichten aus dem Kontaktformular">
+<option value="none">–  kein Zugriff</option><option value="read">Lesen</option><option value="full" selected="">Voll</option></select></td>
+<td><select name="perm[8][kontaktanfragen]" data-l="none" data-dh106="" aria-label="Social Media: Nachrichten aus dem Kontaktformular">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+<tr class="tb-area"><td colspan="9">System</td></tr>
+<tr><td>Benutzer anlegen, Rollen vergeben<br><small class="tb-muted">nur Admin</small></td>
+<td><select name="perm[1][benutzer]" data-l="none" data-dh107="" disabled="" aria-label="Mitglied: Benutzer anlegen, Rollen vergeben">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[2][benutzer]" data-l="none" data-dh108="" disabled="" aria-label="Notenwart: Benutzer anlegen, Rollen vergeben">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[3][benutzer]" data-l="none" data-dh109="" disabled="" aria-label="Terminplaner: Benutzer anlegen, Rollen vergeben">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[4][benutzer]" data-l="none" data-dh110="" disabled="" aria-label="Dirigent: Benutzer anlegen, Rollen vergeben">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[5][benutzer]" data-l="none" data-dh111="" disabled="" aria-label="Kassenwart: Benutzer anlegen, Rollen vergeben">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[6][benutzer]" data-l="none" data-dh112="" disabled="" aria-label="Vorstand: Benutzer anlegen, Rollen vergeben">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><select name="perm[8][benutzer]" data-l="none" data-dh113="" disabled="" aria-label="Social Media: Benutzer anlegen, Rollen vergeben">
+<option value="none" selected="">–  kein Zugriff</option><option value="read">Lesen</option><option value="full">Voll</option></select></td>
+<td><span class="tb-badge tb-badge-green">Voll</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="tb-actionsbar"><button class="tb-btn" type="submit"><span class="material-symbols-outlined">save</span>Rechte speichern</button></div></section>
+</form>
+</div>
+</div>
+</div>
+<footer class="tb-foot"><div class="tb-in">
+<div class="tb-fb"><span class="tb-logo-tile"><img class="tb-logo" src="../assets/img/logo-tura.png" alt="Wappen TURA Spielleute-Orchester Bremen" width="80" height="122"></span><div><b>TURA Bremen</b><span>Spielleute-Orchester · Musik verbindet – seit Generationen.</span></div></div>
+<nav aria-label="Rechtliches"><a href="./impressum.html">Impressum</a><a href="./datenschutz.html">Datenschutz</a><a href="./kontakt.html">Kontakt</a></nav>
+<div class="tb-soc" aria-label="Social Media"><a href="https://instagram.com/turabremen" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle></svg></a></div>
+<small>© 2026 TURA Bremen</small></div></footer>
+<div aria-label="Benachrichtigungen" class="pop-panel" hidden="" id="pop-notif" role="dialog">
+<div class="pop-h"><b>Benachrichtigungen</b><button class="pop-link" data-dh114="" type="button">Alle als gelesen markieren</button></div>
+<a class="pop-item unread" href="./social-media.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Fotos/Videos: Eva S.</b><span>3 neue Dateien im Eingang</span><small>vor 4 Std.</small></span></a>
+<a class="pop-item unread" href="./social-media.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Fotos/Videos: Eva S.</b><span>3 neue Dateien im Eingang</span><small>vor 4 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-25.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Default-Test</b><span>Sa, 07.11.2026, 19:15 Uhr</span><small>vor 5 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-24.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Listen-Test</b><span>Do, 05.11.2026, 19:15 Uhr</span><small>vor 5 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-23.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Vereinsfoto Info</b><span>Di, 10.11.2026, 17:00 Uhr</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-22.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Gesamtprobe Test</b><span>So, 08.11.2026, 19:00 Uhr</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kontaktanfragen.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Nachricht: Auftrittsanfrage</b><span>Schützenverein Lesum – Schützenfest am 13.06.2027, Umzug 14 Uhr.</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kontaktanfragen.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Nachricht: Mitspielen / Anfängerkurs</b><span>Familie Meier – Instrument: Lyra Alter: 11</span><small>vor 6 Std.</small></span></a>
+</div>
+<script src="../assets/js/shared/benachrichtigungen.js"></script>
+<script src="../assets/js/shared/menue.js"></script>
+<script src="../assets/js/app.js"></script>
+
+
+<script>
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return togglePop('notif',this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh0]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){tbMenu(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh1]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh2]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh3]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh4]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh5]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh6]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh7]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh8]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh9]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh10]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh11]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh12]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh13]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh14]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh15]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh16]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh17]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh18]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh19]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh20]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh21]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh22]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh23]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh24]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh25]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh26]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh27]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh28]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh29]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh30]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh31]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh32]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh33]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh34]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh35]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh36]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh37]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh38]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh39]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh40]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh41]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh42]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh43]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh44]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh45]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh46]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh47]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh48]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh49]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh50]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh51]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh52]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh53]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh54]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh55]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh56]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh57]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh58]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh59]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh60]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh61]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh62]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh63]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh64]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh65]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh66]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh67]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh68]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh69]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh70]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh71]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh72]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh73]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh74]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh75]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh76]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh77]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh78]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh79]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh80]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh81]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh82]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh83]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh84]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh85]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh86]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh87]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh88]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh89]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh90]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh91]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh92]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh93]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh94]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh95]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh96]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh97]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh98]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh99]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh100]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh101]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh102]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh103]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh104]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh105]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh106]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh107]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh108]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh109]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh110]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh111]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh112]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){this.dataset.l=this.value
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh113]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){readAll()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh114]'));
+</script>
+
+<div id="demo-bar" role="region" aria-label="Demo">
+ <b>DEMO</b><span>Ansicht:</span>
+ <select id="demo-who" aria-label="Ansicht wechseln">
+  <option value="gast">Besucher (öffentlich)</option><option value="aktiv">Eva – aktives Mitglied</option><option value="passiv">Clara – passives Mitglied</option><option value="admin" selected>Marcel – Admin</option>
+ </select>
+ <a href="../index.html">Übersicht</a>
+</div>
+<div id="demo-toast" role="status" aria-live="polite" hidden></div>
+<style>
+#demo-bar{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483646;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;border-radius:999px;background:#0a1d37;color:#fff;font:600 13px Manrope,system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:calc(100vw - 24px)}
+#demo-bar b{background:#fdd000;color:#0a1d37;border-radius:999px;padding:2px 8px;font-size:11px;letter-spacing:.08em}
+#demo-bar select{font:600 13px Manrope,system-ui,sans-serif;border:0;border-radius:999px;padding:5px 8px;background:#1e3a5f;color:#fff;max-width:52vw}
+#demo-bar a{color:#cfe0f7;text-decoration:underline;white-space:nowrap}
+#demo-bar span{opacity:.75}
+@media (max-width:520px){#demo-bar span{display:none}}
+#demo-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(68px + env(safe-area-inset-bottom,0px));z-index:2147483647;background:#fff;color:#0a1d37;border:2px solid #0a1d37;border-radius:12px;padding:12px 16px;font:600 14px/1.4 Manrope,system-ui,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.25);max-width:min(440px,calc(100vw - 32px));text-align:center}
+</style>
+<script>
+(function(){
+ var MSG='Demo-Ansicht: Hier wird nichts gespeichert. Im echten Portal würde das jetzt ausgeführt.';
+ var t=document.getElementById('demo-toast'),tm;
+ function toast(m){t.textContent=m||MSG;t.hidden=false;clearTimeout(tm);tm=setTimeout(function(){t.hidden=true;},3200);}
+ window.demoToast=toast;
+ window.confirm=function(){return true;};window.alert=function(m){toast(m);};
+ document.getElementById('demo-who').addEventListener('change',function(){location.href='../'+this.value+'/'+(this.value==='gast'?'startseite.html':'dashboard.html');});
+ function isLogin(f){return f.querySelector('#username')&&f.querySelector('#password');}
+ document.addEventListener('submit',function(e){var f=e.target;e.preventDefault();
+   if(isLogin(f)){location.href='../index.html';return;}toast();},true);
+ HTMLFormElement.prototype.submit=function(){if(isLogin(this)){location.href='../index.html';return;}toast();};
+ var of=window.fetch;window.fetch=function(u,o){if(o&&o.method&&o.method.toUpperCase()!=='GET'){toast();return Promise.reject(new Error('Demo – nichts gespeichert'));}return of.apply(this,arguments);};
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo]');if(a){e.preventDefault();toast(a.dataset.demo);}},true);
+})();
+</script>
+</body></html>

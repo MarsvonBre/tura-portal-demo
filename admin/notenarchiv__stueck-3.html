@@ -1,0 +1,262 @@
+<!DOCTYPE html><html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notenarchiv · TURA Bremen</title>
+<meta name="robots" content="noindex, nofollow"><link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/p/notenarchiv.css">
+<link rel="stylesheet" href="../assets/css/shared/mobilmenue.css">
+<link rel="stylesheet" href="../assets/css/shared/benachrichtigungen.css">
+<link rel="stylesheet" href="../assets/css/shared/mobil.css">
+<link rel="stylesheet" href="../assets/css/shared/layout.css">
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body class="bg-surface text-on-surface min-h-screen" data-base="/">
+<header class="tb-head" data-area="M"><div class="tb-in">
+<a class="tb-brand" href="./dashboard.html"><img class="tb-logo" src="../assets/img/logo-tura.png" alt="Wappen TURA Spielleute-Orchester Bremen" width="80" height="122"><span class="tb-name">TURA Bremen<small>Mitgliederbereich</small></span></a>
+<nav class="tb-nav" aria-label="Hauptmenü"><a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html" aria-current="page">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><a href="./verwaltung.html">Verwaltung</a></nav>
+<div class="tb-tools">
+<button type="button" class="tb-ic" aria-label="Benachrichtigungen" aria-haspopup="true" data-dh0=""><span class="material-symbols-outlined">notifications</span><span class="pop-badge">9+</span></button>
+<a class="tb-ic" href="./profil.html" title="Profil bearbeiten" aria-label="Profil bearbeiten"><span class="material-symbols-outlined">account_circle</span></a>
+<form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><button type="submit" class="tb-ic tb-out" title="Abmelden" aria-label="Abmelden"><span class="material-symbols-outlined">logout</span></button></form><button type="button" class="tb-burger" aria-label="Menü" aria-expanded="false" data-dh1=""><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div><div class="tb-mob" hidden="">
+<a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html" aria-current="page">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><a href="./verwaltung.html">Verwaltung</a><h6>Konto</h6><a href="./profil.html">Profil bearbeiten</a><form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><button type="submit" class="tb-red" title="Abmelden" aria-label="Abmelden">Abmelden</button></form></div></header>
+<div class="tb-main">
+<div class="tb-page">
+<header class="tb-pagehead">
+<div><span class="tb-kicker">Mitgliederbereich</span><h1 class="tb-h1">Notenarchiv</h1>
+<p class="tb-sub">7 Stücke im Repertoire · deine Stimmen: Kleine Trommel</p></div>
+<div class="tb-row"><a class="tb-btn tb-btn-sec" href="./noten-verwaltung.html"><span class="material-symbols-outlined">edit_note</span>Noten verwalten</a></div></header>
+
+
+<section class="tb-panel">
+<div class="tb-panel-h">
+<div class="tb-search"><span class="material-symbols-outlined">search</span><input type="search" id="na-q" placeholder="Titel oder Komponist" data-dh2="" aria-label="Stück suchen"></div>
+<div class="tb-row">
+<select id="na-genre" data-dh3="" class="tb-select" aria-label="Genre"><option value="">Alle Genres</option><option>Marsch</option><option>Polka</option><option>Modern</option><option>Kirchenmusik</option></select>
+<label class="ao-toggle"><input type="checkbox" id="na-ao" data-dh4=""><span aria-hidden="true" class="ao-sw"></span><span>Aussortierte (1)</span></label></div>
+</div>
+<div class="tb-chips na-chips" role="tablist" aria-label="Auswahl">
+<button type="button" class="tb-chip" data-f="" data-dh5="">Alle</button>
+<button type="button" class="tb-chip is-on" data-f="mine" data-dh6=""><span class="material-symbols-outlined">person</span>Mit meiner Stimme (6)</button><button type="button" class="tb-chip" data-f="fav" data-dh7=""><span class="material-symbols-outlined">favorite</span>Favoriten (<span id="na-favn">0</span>)</button>
+</div>
+
+<ul class="na-list" id="na-list">
+<li class="na-item is-off" data-q="alte kameraden  carl teike " data-g="" data-ao="1" data-mine="0" data-fav="0" data-id="4" hidden="">
+<a class="na-main" href="./notenarchiv__stueck-4.html">
+<span class="na-t">Alte Kameraden <span class="tb-badge tb-badge-grey">Aussortiert</span></span>
+<span class="na-c">Carl Teike</span>
+<span class="na-m"><span class="tb-fileicons"><span title="Noten-PDFs"><span class="material-symbols-outlined">picture_as_pdf</span>1</span><span title="Aufnahmen" class="is-none"><span class="material-symbols-outlined">headphones</span></span></span></span>
+</a>
+<form method="post" action="#" class="na-fav-f"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="4">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh8=""><span class="material-symbols-outlined">favorite</span></button></form>
+</li>
+<li class="na-item" data-q="amazing grace  traditional arr. m. jonas" data-g="Kirchenmusik" data-ao="0" data-mine="1" data-fav="0" data-id="23">
+<a class="na-main" href="./notenarchiv__stueck-23.html">
+<span class="na-t">Amazing Grace</span>
+<span class="na-c">Traditional · Arr. Arr. M. Jonas</span>
+<span class="na-m"><span class="tb-badge tb-badge-red">Kirchenmusik</span><span class="tb-badge"><span class="material-symbols-outlined">person</span>Deine Stimme</span><span class="tb-fileicons"><span title="Noten-PDFs"><span class="material-symbols-outlined">picture_as_pdf</span>5</span><span title="Aufnahmen" class="is-none"><span class="material-symbols-outlined">headphones</span></span></span></span>
+</a>
+<form method="post" action="#" class="na-fav-f"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="23">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh9=""><span class="material-symbols-outlined">favorite</span></button></form>
+</li>
+<li class="na-item" data-q="böhmischer traum  norbert gälle " data-g="Polka" data-ao="0" data-mine="1" data-fav="0" data-id="21">
+<a class="na-main" href="./notenarchiv__stueck-21.html">
+<span class="na-t">Böhmischer Traum</span>
+<span class="na-c">Norbert Gälle</span>
+<span class="na-m"><span class="tb-badge tb-badge-red">Polka</span><span class="tb-badge"><span class="material-symbols-outlined">person</span>Deine Stimme</span><span class="tb-fileicons"><span title="Noten-PDFs"><span class="material-symbols-outlined">picture_as_pdf</span>5</span><span title="Aufnahmen" class="is-none"><span class="material-symbols-outlined">headphones</span></span></span></span>
+</a>
+<form method="post" action="#" class="na-fav-f"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="21">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh10=""><span class="material-symbols-outlined">favorite</span></button></form>
+</li>
+<li class="na-item" data-q="highland cathedral  ulrich roever, michael korb arr. für spielmannszug" data-g="Modern" data-ao="0" data-mine="1" data-fav="0" data-id="20">
+<a class="na-main" href="./notenarchiv__stueck-20.html">
+<span class="na-t">Highland Cathedral</span>
+<span class="na-c">Ulrich Roever, Michael Korb · Arr. Arr. für Spielmannszug</span>
+<span class="na-m"><span class="tb-badge tb-badge-red">Modern</span><span class="tb-badge"><span class="material-symbols-outlined">person</span>Deine Stimme</span><span class="tb-fileicons"><span title="Noten-PDFs"><span class="material-symbols-outlined">picture_as_pdf</span>6</span><span title="Aufnahmen"><span class="material-symbols-outlined">headphones</span></span></span></span>
+</a>
+<form method="post" action="#" class="na-fav-f"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="20">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh11=""><span class="material-symbols-outlined">favorite</span></button></form>
+</li>
+<li class="na-item" data-q="mehrspur-test   " data-g="" data-ao="0" data-mine="0" data-fav="0" data-id="24" hidden="">
+<a class="na-main" href="./notenarchiv__stueck-24.html">
+<span class="na-t">Mehrspur-Test</span>
+<span class="na-c"></span>
+<span class="na-m"><span class="tb-fileicons"><span title="Noten-PDFs"><span class="material-symbols-outlined">picture_as_pdf</span>1</span><span title="Aufnahmen"><span class="material-symbols-outlined">headphones</span>2</span></span></span>
+</a>
+<form method="post" action="#" class="na-fav-f"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="24">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh12=""><span class="material-symbols-outlined">favorite</span></button></form>
+</li>
+<li class="na-item" data-q="preußens gloria  johann gottfried piefke " data-g="Marsch" data-ao="0" data-mine="1" data-fav="0" data-id="3">
+<a class="na-main" href="./notenarchiv__stueck-3.html">
+<span class="na-t">Preußens Gloria</span>
+<span class="na-c">Johann Gottfried Piefke</span>
+<span class="na-m"><span class="tb-badge tb-badge-red">Marsch</span><span class="tb-badge"><span class="material-symbols-outlined">person</span>Deine Stimme</span><span class="tb-fileicons"><span title="Noten-PDFs"><span class="material-symbols-outlined">picture_as_pdf</span>6</span><span title="Aufnahmen"><span class="material-symbols-outlined">headphones</span></span></span></span>
+</a>
+<form method="post" action="#" class="na-fav-f"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="3">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh13=""><span class="material-symbols-outlined">favorite</span></button></form>
+</li>
+<li class="na-item" data-q="radetzky-marsch op. 228 johann strauss (vater) " data-g="Marsch" data-ao="0" data-mine="1" data-fav="0" data-id="19">
+<a class="na-main" href="./notenarchiv__stueck-19.html">
+<span class="na-t">Radetzky-Marsch</span>
+<span class="na-c">Johann Strauss (Vater)</span>
+<span class="na-m"><span class="tb-badge tb-badge-red">Marsch</span><span class="tb-badge"><span class="material-symbols-outlined">person</span>Deine Stimme</span><span class="tb-fileicons"><span title="Noten-PDFs"><span class="material-symbols-outlined">picture_as_pdf</span>6</span><span title="Aufnahmen"><span class="material-symbols-outlined">headphones</span></span></span></span>
+</a>
+<form method="post" action="#" class="na-fav-f"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="19">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh14=""><span class="material-symbols-outlined">favorite</span></button></form>
+</li>
+<li class="na-item" data-q="yorckscher marsch am ii, 37 ludwig van beethoven " data-g="Marsch" data-ao="0" data-mine="1" data-fav="0" data-id="22">
+<a class="na-main" href="./notenarchiv__stueck-22.html">
+<span class="na-t">Yorckscher Marsch</span>
+<span class="na-c">Ludwig van Beethoven</span>
+<span class="na-m"><span class="tb-badge tb-badge-red">Marsch</span><span class="tb-badge"><span class="material-symbols-outlined">person</span>Deine Stimme</span><span class="tb-fileicons"><span title="Noten-PDFs"><span class="material-symbols-outlined">picture_as_pdf</span>5</span><span title="Aufnahmen" class="is-none"><span class="material-symbols-outlined">headphones</span></span></span></span>
+</a>
+<form method="post" action="#" class="na-fav-f"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="22">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh15=""><span class="material-symbols-outlined">favorite</span></button></form>
+</li>
+</ul>
+<p class="tb-empty" id="na-none" hidden="">Keine Stücke gefunden.</p>
+</section>
+</div>
+
+<div class="tb-modal-bg" id="na-modal" data-dh16="">
+<div class="tb-modal na-modal" role="dialog" aria-modal="true" aria-labelledby="na-mt">
+<div class="tb-modal-h"><span class="material-symbols-outlined" style="color:#1e4d8c">library_music</span>
+<div style="flex:1;min-width:0"><h2 id="na-mt">Preußens Gloria</h2>
+<p class="tb-muted" style="margin:4px 0 0">Johann Gottfried Piefke · Marsch · 3:20 Min</p>
+</div>
+<form method="post" action="#"><input type="hidden" name="_csrf" value="78533e2ae49361a5c7821ca663eb567948a9cb2919309c988cb50f6c4160c743"><input type="hidden" name="id" value="3">
+<button class="na-fav" aria-pressed="false" aria-label="Favorit" title="Favorit" data-dh17=""><span class="material-symbols-outlined">favorite</span></button></form>
+<button type="button" class="na-x" data-dh18="" aria-label="Schließen"><span class="material-symbols-outlined" style="color:#5d6678">close</span></button>
+</div>
+<div class="tb-modal-b">
+<div class="na-audio"><span class="tb-label">Aufnahme</span>
+<div class="na-rec"><span>Aufnahme (ganzes Lied)</span><audio controls="" preload="none" src="../media/267bf09c988bab40f9860103.mp3"></audio></div></div>
+<div><span class="tb-label">Deine Stimmen</span>
+<ul class="na-fl"><li class="na-f is-mine"><span class="material-symbols-outlined">picture_as_pdf</span><span class="na-f-l">Kleine Trommel</span><a class="tb-btn tb-btn-sec tb-btn-sm" href="../media/27b45a0442c337392e9f20df.pdf" target="_blank" rel="noopener"><span class="material-symbols-outlined">visibility</span>Ansehen</a><a class="tb-btn tb-btn-sm" href="../media/27b45a0442c337392e9f20df.pdf"><span class="material-symbols-outlined">download</span><span class="na-hide-s">Laden</span></a></li></ul>
+</div>
+<div><span class="tb-label">Partitur</span><ul class="na-fl"><li class="na-f"><span class="material-symbols-outlined">picture_as_pdf</span><span class="na-f-l">Gesamtpartitur</span><a class="tb-btn tb-btn-sec tb-btn-sm" href="../media/b23ab5ddd58f257aceb31383.pdf" target="_blank" rel="noopener"><span class="material-symbols-outlined">visibility</span>Ansehen</a><a class="tb-btn tb-btn-sm" href="../media/b23ab5ddd58f257aceb31383.pdf"><span class="material-symbols-outlined">download</span><span class="na-hide-s">Laden</span></a></li></ul></div><details class="na-more"><summary>Weitere Stimmen (4)</summary><ul class="na-fl"><li class="na-f"><span class="material-symbols-outlined">picture_as_pdf</span><span class="na-f-l">Querflöte 1</span><a class="tb-btn tb-btn-sec tb-btn-sm" href="../media/7c5c98449eb2d3d4d47707d3.pdf" target="_blank" rel="noopener"><span class="material-symbols-outlined">visibility</span>Ansehen</a><a class="tb-btn tb-btn-sm" href="../media/7c5c98449eb2d3d4d47707d3.pdf"><span class="material-symbols-outlined">download</span><span class="na-hide-s">Laden</span></a></li><li class="na-f"><span class="material-symbols-outlined">picture_as_pdf</span><span class="na-f-l">Querflöte 2</span><a class="tb-btn tb-btn-sec tb-btn-sm" href="../media/0163a1239004aec5e7a04821.pdf" target="_blank" rel="noopener"><span class="material-symbols-outlined">visibility</span>Ansehen</a><a class="tb-btn tb-btn-sm" href="../media/0163a1239004aec5e7a04821.pdf"><span class="material-symbols-outlined">download</span><span class="na-hide-s">Laden</span></a></li><li class="na-f"><span class="material-symbols-outlined">picture_as_pdf</span><span class="na-f-l">Lyra</span><a class="tb-btn tb-btn-sec tb-btn-sm" href="../media/31183bc55b16eb74170180d6.pdf" target="_blank" rel="noopener"><span class="material-symbols-outlined">visibility</span>Ansehen</a><a class="tb-btn tb-btn-sm" href="../media/31183bc55b16eb74170180d6.pdf"><span class="material-symbols-outlined">download</span><span class="na-hide-s">Laden</span></a></li><li class="na-f"><span class="material-symbols-outlined">picture_as_pdf</span><span class="na-f-l">Große Trommel</span><a class="tb-btn tb-btn-sec tb-btn-sm" href="../media/10b1677e84b35fa026ed3aea.pdf" target="_blank" rel="noopener"><span class="material-symbols-outlined">visibility</span>Ansehen</a><a class="tb-btn tb-btn-sm" href="../media/10b1677e84b35fa026ed3aea.pdf"><span class="material-symbols-outlined">download</span><span class="na-hide-s">Laden</span></a></li></ul></details>
+</div>
+<div class="tb-modal-f">
+<a class="tb-btn tb-btn-sec" href="#" data-demo="Downloads (ZIP, Excel-Liste, Kalender-Abo) gibt es nur im echten Portal."><span class="material-symbols-outlined">folder_zip</span>Alle Noten als ZIP</a><a class="tb-btn tb-btn-sec" href="./stueck-bearbeiten__id-3.html"><span class="material-symbols-outlined">edit</span>Bearbeiten</a><button type="button" class="tb-btn" data-dh19="">Schließen</button>
+</div>
+</div>
+</div>
+
+<script>
+var naF='mine';
+function naChip(b){naF=b.dataset.f;document.querySelectorAll('.na-chips .tb-chip').forEach(function(c){c.classList.toggle('is-on',c===b);});naFilter();}
+function naFilter(){var q=(document.getElementById('na-q').value||'').trim().toLowerCase(),g=document.getElementById('na-genre').value,aoEl=document.getElementById('na-ao'),ao=aoEl&&aoEl.checked,n=0;
+  document.querySelectorAll('#na-list .na-item').forEach(function(li){var ok=(!q||li.dataset.q.indexOf(q)>-1)&&(!g||li.dataset.g===g)&&(ao||li.dataset.ao!=='1')&&(!naF||li.dataset[naF]==='1');li.hidden=!ok;if(ok)n++;});
+  var none=document.getElementById('na-none');if(none)none.hidden=n>0;}
+function naFav(btn){var f=btn.form,fd=new FormData(f);fd.append('ajax','1');
+  fetch(f.action,{method:'POST',body:fd,credentials:'same-origin'}).then(function(r){return r.json();}).then(function(j){var id=f.querySelector('[name=id]').value;
+    document.querySelectorAll('.na-fav').forEach(function(b){if(b.form.querySelector('[name=id]').value===id){b.classList.toggle('is-on',j.fav);b.setAttribute('aria-pressed',j.fav?'true':'false');b.firstElementChild.style.fontVariationSettings=j.fav?"'FILL' 1":'';}});
+    var li=document.querySelector('.na-item[data-id="'+id+'"]');if(li)li.dataset.fav=j.fav?'1':'0';
+    document.getElementById('na-favn').textContent=document.querySelectorAll('.na-item[data-fav="1"]').length;naFilter();}).catch(function(){f.submit();});return false;}
+function naClose(){var m=document.getElementById('na-modal');if(m){m.querySelectorAll('audio').forEach(function(a){a.pause();});m.remove();}history.replaceState(null,'',location.pathname);}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')naClose();});
+if(document.getElementById('na-list'))naFilter();
+</script>
+</div>
+<footer class="tb-foot"><div class="tb-in">
+<div class="tb-fb"><span class="tb-logo-tile"><img class="tb-logo" src="../assets/img/logo-tura.png" alt="Wappen TURA Spielleute-Orchester Bremen" width="80" height="122"></span><div><b>TURA Bremen</b><span>Spielleute-Orchester · Musik verbindet – seit Generationen.</span></div></div>
+<nav aria-label="Rechtliches"><a href="./impressum.html">Impressum</a><a href="./datenschutz.html">Datenschutz</a><a href="./kontakt.html">Kontakt</a></nav>
+<div class="tb-soc" aria-label="Social Media"><a href="https://instagram.com/turabremen" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle></svg></a></div>
+<small>© 2026 TURA Bremen</small></div></footer>
+<div aria-label="Benachrichtigungen" class="pop-panel" hidden="" id="pop-notif" role="dialog">
+<div class="pop-h"><b>Benachrichtigungen</b><button class="pop-link" data-dh20="" type="button">Alle als gelesen markieren</button></div>
+<a class="pop-item unread" href="./social-media.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Fotos/Videos: Eva S.</b><span>3 neue Dateien im Eingang</span><small>vor 4 Std.</small></span></a>
+<a class="pop-item unread" href="./social-media.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Fotos/Videos: Eva S.</b><span>3 neue Dateien im Eingang</span><small>vor 4 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-25.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Default-Test</b><span>Sa, 07.11.2026, 19:15 Uhr</span><small>vor 5 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-24.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Listen-Test</b><span>Do, 05.11.2026, 19:15 Uhr</span><small>vor 5 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-23.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Vereinsfoto Info</b><span>Di, 10.11.2026, 17:00 Uhr</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kalender__termin-22.html"><span class="material-symbols-outlined pop-ic">event_available</span><span class="pop-tx"><b>Neuer Termin: Gesamtprobe Test</b><span>So, 08.11.2026, 19:00 Uhr</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kontaktanfragen.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Nachricht: Auftrittsanfrage</b><span>Schützenverein Lesum – Schützenfest am 13.06.2027, Umzug 14 Uhr.</span><small>vor 6 Std.</small></span></a>
+<a class="pop-item unread" href="./kontaktanfragen.html"><span class="material-symbols-outlined pop-ic">info</span><span class="pop-tx"><b>Neue Nachricht: Mitspielen / Anfängerkurs</b><span>Familie Meier – Instrument: Lyra Alter: 11</span><small>vor 6 Std.</small></span></a>
+</div>
+<script src="../assets/js/shared/benachrichtigungen.js"></script>
+<script src="../assets/js/shared/menue.js"></script>
+<script src="../assets/js/app.js"></script>
+
+
+<script>
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return togglePop('notif',this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh0]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){tbMenu(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh1]'));
+(function(el){if(!el)return;el.addEventListener("input",function(event){var r=(function(event){naFilter()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh2]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){naFilter()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh3]'));
+(function(el){if(!el)return;el.addEventListener("change",function(event){var r=(function(event){naFilter()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh4]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){naChip(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh5]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){naChip(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh6]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){naChip(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh7]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh8]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh9]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh10]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh11]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh12]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh13]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh14]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh15]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){if(event.target===this)naClose()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh16]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){return naFav(this)
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh17]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){naClose()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh18]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){naClose()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh19]'));
+(function(el){if(!el)return;el.addEventListener("click",function(event){var r=(function(event){readAll()
+}).call(el,event);if(r===false){event.preventDefault();}});})(document.querySelector('[data-dh20]'));
+</script>
+
+<div id="demo-bar" role="region" aria-label="Demo">
+ <b>DEMO</b><span>Ansicht:</span>
+ <select id="demo-who" aria-label="Ansicht wechseln">
+  <option value="gast">Besucher (öffentlich)</option><option value="aktiv">Eva – aktives Mitglied</option><option value="passiv">Clara – passives Mitglied</option><option value="admin" selected>Marcel – Admin</option>
+ </select>
+ <a href="../index.html">Übersicht</a>
+</div>
+<div id="demo-toast" role="status" aria-live="polite" hidden></div>
+<style>
+#demo-bar{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483646;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;border-radius:999px;background:#0a1d37;color:#fff;font:600 13px Manrope,system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:calc(100vw - 24px)}
+#demo-bar b{background:#fdd000;color:#0a1d37;border-radius:999px;padding:2px 8px;font-size:11px;letter-spacing:.08em}
+#demo-bar select{font:600 13px Manrope,system-ui,sans-serif;border:0;border-radius:999px;padding:5px 8px;background:#1e3a5f;color:#fff;max-width:52vw}
+#demo-bar a{color:#cfe0f7;text-decoration:underline;white-space:nowrap}
+#demo-bar span{opacity:.75}
+@media (max-width:520px){#demo-bar span{display:none}}
+#demo-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(68px + env(safe-area-inset-bottom,0px));z-index:2147483647;background:#fff;color:#0a1d37;border:2px solid #0a1d37;border-radius:12px;padding:12px 16px;font:600 14px/1.4 Manrope,system-ui,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.25);max-width:min(440px,calc(100vw - 32px));text-align:center}
+</style>
+<script>
+(function(){
+ var MSG='Demo-Ansicht: Hier wird nichts gespeichert. Im echten Portal würde das jetzt ausgeführt.';
+ var t=document.getElementById('demo-toast'),tm;
+ function toast(m){t.textContent=m||MSG;t.hidden=false;clearTimeout(tm);tm=setTimeout(function(){t.hidden=true;},3200);}
+ window.demoToast=toast;
+ window.confirm=function(){return true;};window.alert=function(m){toast(m);};
+ document.getElementById('demo-who').addEventListener('change',function(){location.href='../'+this.value+'/'+(this.value==='gast'?'startseite.html':'dashboard.html');});
+ function isLogin(f){return f.querySelector('#username')&&f.querySelector('#password');}
+ document.addEventListener('submit',function(e){var f=e.target;e.preventDefault();
+   if(isLogin(f)){location.href='../index.html';return;}toast();},true);
+ HTMLFormElement.prototype.submit=function(){if(isLogin(this)){location.href='../index.html';return;}toast();};
+ var of=window.fetch;window.fetch=function(u,o){if(o&&o.method&&o.method.toUpperCase()!=='GET'){toast();return Promise.reject(new Error('Demo – nichts gespeichert'));}return of.apply(this,arguments);};
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo]');if(a){e.preventDefault();toast(a.dataset.demo);}},true);
+})();
+</script>
+</body></html>

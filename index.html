@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TURA Portal Demo</title>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: schmale Leitspalte, oben Vereinsband, darunter vier Ansichten als gleich hohe Karten, unten Testliste */
+:root{
+ --bg:#f4f6f9; --surface:#ffffff; --ink:#0a1d37; --muted:#4d5a6e; --line:#d8dee8;
+ --navy:#0a1d37; --red:#b3000c; --gold:#fdd000; --accent:#1e4d8c; --chip:#eef3fa; --btn:#0a1d37; --btnline:#0a1d37;
+ --serif:'Noto Serif',Georgia,serif; --sans:Manrope,system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+ --bg:#0b1422; --surface:#13203a; --ink:#e8eef8; --muted:#a9b6ca; --line:#2a3a57; --accent:#8fb6ee; --chip:#1b2c4a; --btn:#1e3a5f; --btnline:#3d5f8f; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1422; --surface:#13203a; --ink:#e8eef8; --muted:#a9b6ca; --line:#2a3a57; --accent:#8fb6ee; --chip:#1b2c4a; --btn:#1e3a5f; --btnline:#3d5f8f; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:400 15.5px/1.55 var(--sans);margin:0}
+.band{background:var(--navy);color:#fff;border-bottom:4px solid var(--red)}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.band .wrap{padding-block:36px 32px;display:grid;gap:10px}
+.tag{justify-self:start;background:var(--gold);color:#0a1d37;font:800 11.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:4px 10px}
+h1{font:700 clamp(28px,5vw,42px)/1.15 var(--serif);margin:0;text-wrap:balance}
+.lead{margin:0;max-width:62ch;color:#cfdbee;font-size:16.5px}
+main.wrap{padding-block:28px 56px;display:grid;gap:36px}
+h2{font:700 22px/1.25 var(--serif);margin:0 0 4px;text-wrap:balance}
+.sub{margin:0;color:var(--muted);max-width:68ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:10px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:4px;align-content:start}
+.fact b{font-weight:800}
+.fact span{color:var(--muted);font-size:14.5px}
+.views{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.view{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;grid-template-rows:auto auto 1fr auto;gap:10px;min-width:0}
+.view .who{font:700 18px/1.3 var(--serif)}
+.view .role{justify-self:start;font:700 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--chip);border-radius:999px;padding:3px 9px}
+.view ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px;display:grid;gap:4px;align-content:start}
+.go{display:inline-flex;justify-content:center;align-items:center;background:var(--btn);color:#fff;text-decoration:none;font:700 15px var(--sans);border-radius:10px;padding:11px 14px;border:2px solid var(--btnline)}
+.go:hover{background:var(--red);border-color:var(--red)}
+.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.checks{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 18px;margin-top:14px}
+.checks details{border-bottom:1px solid var(--line);padding:12px 0}
+.checks details:last-child{border-bottom:0}
+.checks summary{cursor:pointer;font-weight:700}
+.checks ol{margin:8px 0 0;padding-left:20px;color:var(--muted);display:grid;gap:4px}
+.checks a{color:var(--accent);font-weight:700}
+.note{font-size:14px;color:var(--muted);margin:12px 0 0}
+</style>
+
+<header class="band"><div class="wrap">
+<span class="tag">Klick-Demo</span>
+<h1>Spielleute-Orchester TURA Bremen – neues Portal</h1>
+<p class="lead">Die Seiten sind echt erzeugt, mit Beispielmitgliedern, Terminen und Noten. Du kannst dich durch alles durchklicken. Gespeichert wird nichts.</p>
+</div></header>
+
+<main class="wrap">
+<section>
+<h2>Was in der Demo geht</h2>
+<div class="facts">
+<div class="fact"><b>Klicken, blättern, ansehen</b><span>Alle Seiten, Kalender, Termindetails, Notenarchiv und Verwaltung, auch am Handy.</span></div>
+<div class="fact"><b>Anhören und Noten öffnen</b><span>Hörproben, ganze Aufnahmen und Noten-PDFs funktionieren. Den Hörproben-Schnitt kannst du ausprobieren.</span></div>
+<div class="fact"><b>Nichts wird gespeichert</b><span>Zusagen, Formulare, Uploads und Downloads zeigen nur einen Hinweis. Dafür braucht es später den echten Server.</span></div>
+</div>
+</section>
+
+<section>
+<h2>Ansicht wählen</h2>
+<p class="sub">Jede Ansicht zeigt das Portal so, wie diese Person es sieht. Wechseln geht jederzeit über die dunkle Leiste unten links.</p>
+<div class="views">
+<article class="view"><span class="role">Öffentlich</span><span class="who">Besucher</span>
+<ul><li>Startseite mit „Nächste Auftritte“</li><li>Repertoire mit Hörproben</li><li>Anfängerkurs, Über uns, Kontakt</li></ul>
+<a class="go" href="gast/startseite.html">Öffentliche Seite</a></article>
+<article class="view"><span class="role">Aktives Mitglied</span><span class="who">Eva Schulz · Querflöte</span>
+<ul><li>Dashboard mit offenen Rückmeldungen</li><li>Kalender: zu- und absagen</li><li>Notenarchiv: eigene Stimmen, Favoriten</li></ul>
+<a class="go" href="aktiv/dashboard.html">Als Eva ansehen</a></article>
+<article class="view"><span class="role">Passives Mitglied</span><span class="who">Clara Lenz</span>
+<ul><li>Sieht Termine, aber keine Anfragen</li><li>Bei Auftritten als Betreuer eintragen</li><li>Proben nur zur Info</li></ul>
+<a class="go" href="passiv/dashboard.html">Als Clara ansehen</a></article>
+<article class="view"><span class="role">Admin</span><span class="who">Marcel Jonas</span>
+<ul><li>Übersicht mit Aufgaben und Nutzung</li><li>Termine, Noten, Mitteilungen</li><li>Webseite pflegen, Nachrichten</li></ul>
+<a class="go" href="admin/verwaltung.html">Als Admin ansehen</a></article>
+</div>
+</section>
+
+<section>
+<h2>Testliste</h2>
+<p class="sub">Ein paar Dinge, die du gezielt anschauen kannst.</p>
+<div class="checks">
+<details open><summary>Öffentlich darf nichts Internes stehen</summary><ol>
+<li>Auf der <a href="gast/startseite.html">Startseite</a> bei „Nächste Auftritte“ stehen nur Titel, Datum, Beginn, Ort und Text, kein Treffpunkt und keine Uniform.</li>
+<li>Im <a href="gast/repertoire.html">Repertoire</a> spielt nur der kurze Ausschnitt. Noten gibt es dort nicht.</li></ol></details>
+<details><summary>Passive Mitglieder</summary><ol>
+<li>Bei Clara im <a href="passiv/kalender.html">Kalender</a> eine Probe öffnen: kein Knopf zum Eintragen, nur „Nur zur Info“.</li>
+<li>Einen Auftritt öffnen: Knopf „Als Betreuer eintragen“.</li>
+<li>Auftrittsanfragen tauchen bei Clara gar nicht auf.</li></ol></details>
+<details><summary>Notenarchiv</summary><ol>
+<li>Bei Eva im <a href="aktiv/notenarchiv.html">Notenarchiv</a> auf „Mit meiner Stimme“ tippen, dann ein Stück öffnen: Querflöte 1 und 2 sind hervorgehoben.</li>
+<li>Beim Admin unter <a href="admin/noten-verwaltung.html">Noten verwalten</a> ein Stück bearbeiten und „Aufnahme laden und schneiden“ ausprobieren.</li></ol></details>
+<details><summary>Social Media (neu)</summary><ol>
+<li>Bei Eva oben auf <a href="aktiv/medien-teilen.html">„Fotos teilen“</a>: Fotos oder Videos aus der Galerie hochladen – nur das Social-Media-Team sieht sie.</li>
+<li>Beim Admin im <a href="admin/social-media.html">Eingang</a> Fotos antippen, unten erscheint die Leiste „Neuer Beitrag“, „Gesichtet“, „Aussortieren“.</li>
+<li>Unter <a href="admin/social-beitraege.html">Beiträge</a> einen Beitrag öffnen: Text, Hashtags, Reihenfolge der Bilder und der Knopf „Teilen“ für Instagram/Facebook am Handy.</li>
+<li><a href="admin/social-karte.html">Infokarte erstellen</a>: Vorlage, Format und Hintergrund wählen, Text eintippen – die Karte ändert sich sofort.</li>
+<li>Im <a href="admin/social-media__status-alle.html">Eingang</a> bei einer Infokarte „Auf der Startseite zeigen“ – auf der <a href="gast/startseite.html">Startseite</a> steht der Laternenumzug als erste Kachel.</li></ol></details>
+<details><summary>Webseite pflegen</summary><ol>
+<li><a href="admin/homepage-verwaltung.html">Startseite</a>: Bilder, Kacheln und Texte – Einträge lassen sich aufklappen und verschieben.</li>
+<li><a href="admin/fusszeile-verwaltung.html">Fußzeile &amp; Kontakt</a>: Probenzeiten, Impressum, Social Media.</li>
+<li><a href="admin/kontaktanfragen.html">Nachrichten</a> aus dem Kontaktformular und Anmeldungen zum Anfängerkurs.</li></ol></details>
+<details><summary>Verwaltung</summary><ol>
+<li><a href="admin/verwaltung.html">Übersicht</a>: was zu tun ist, der nächste Termin und die Nutzung der letzten Wochen.</li>
+<li><a href="admin/mitteilungen.html">Mitteilungen</a>: Entwurf, veröffentlichen, „wichtig“ per E-Mail.</li>
+<li><a href="admin/termin-neu.html">Neuer Termin</a>: Terminart „Probe“ wählen, die Sichtbarkeit springt auf „Alle sehen, nur Aktive melden sich“.</li>
+<li><a href="admin/rechte.html">Rechte-Matrix</a> und <a href="admin/rollen.html">Benutzerliste</a> ansehen.</li></ol></details>
+</div>
+<p class="note">Stand: 30.10.2026 – alle Bereiche fertig. Mitglieder, Termine, Noten und Texte sind Beispieldaten.</p>
+</section>
+</main>
+
+</html>
