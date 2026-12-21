@@ -21,24 +21,35 @@
 <div class="tb-tools">
 <button type="button" class="tb-ic" aria-label="Benachrichtigungen" aria-haspopup="true" data-dh0=""><span class="material-symbols-outlined">notifications</span></button>
 <a class="tb-ic" href="./profil.html" title="Profil bearbeiten" aria-label="Profil bearbeiten"><span class="material-symbols-outlined">account_circle</span></a>
-<form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="42bd3817326515edc5063b9c9bc71cf3c15e847b8717575696903dc0b30465b5"><button type="submit" class="tb-ic tb-out" title="Abmelden" aria-label="Abmelden"><span class="material-symbols-outlined">logout</span></button></form><button type="button" class="tb-burger" aria-label="Menü" aria-expanded="false" data-dh1=""><span class="material-symbols-outlined">menu</span></button>
+<form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="511e4a8e5066afcadecde869d0fc51a711e4853dc18ad941fe6d5001d5b9e38a"><button type="submit" class="tb-ic tb-out" title="Abmelden" aria-label="Abmelden"><span class="material-symbols-outlined">logout</span></button></form><button type="button" class="tb-burger" aria-label="Menü" aria-expanded="false" data-dh1=""><span class="material-symbols-outlined">menu</span></button>
 </div>
 </div><div class="tb-mob" hidden>
-<a href="./dashboard.html" aria-current="page">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><h6>Konto</h6><a href="./profil.html">Profil bearbeiten</a><form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="42bd3817326515edc5063b9c9bc71cf3c15e847b8717575696903dc0b30465b5"><button type="submit" class="tb-red" title="Abmelden" aria-label="Abmelden">Abmelden</button></form></div></header>
+<a href="./dashboard.html" aria-current="page">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><h6>Konto</h6><a href="./profil.html">Profil bearbeiten</a><form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="511e4a8e5066afcadecde869d0fc51a711e4853dc18ad941fe6d5001d5b9e38a"><button type="submit" class="tb-red" title="Abmelden" aria-label="Abmelden">Abmelden</button></form></div></header>
 <div class="tb-main">
 <div class="tb-page tb-dash">
 <header class="tb-dash-head">
 <h1 class="tb-h1">Willkommen zurück, Clara</h1>
-<p class="tb-sub">Dein nächster Termin ist in 3 Tagen. Bei 1 Termin fehlt noch deine Rückmeldung.</p>
+<p class="tb-sub">Dein nächster Termin ist in 3 Tagen. Bei 2 Terminen fehlt noch deine Rückmeldung.</p>
 </header>
 
 <section class="tb-panel tb-open-rsvp">
 <div class="tb-panel-h"><div><h2><span class="material-symbols-outlined">pending_actions</span>Offene Rückmeldungen</h2><p>Kurz zu- oder absagen – das hilft bei der Planung.</p></div></div>
 <div class="tb-open-row">
+<span class="tb-datebox" style="--c:#e1000f"><small>JAN</small><b>16</b></span>
+<div class="tb-open-main"><a href="./kalender__termin-5.html">Laternenumzug Vegesack</a><small>Sa, 16.01. · 17:30–19:30 Uhr</small></div>
+<form method="post" action="#" class="tb-myrsvp is-compact">
+<input type="hidden" name="_csrf" value="511e4a8e5066afcadecde869d0fc51a711e4853dc18ad941fe6d5001d5b9e38a"><input type="hidden" name="event" value="5"><input type="hidden" name="zurueck" value="dashboard">
+<div class="tb-myrsvp-btns">
+<button type="submit" name="response" value="zugesagt" class="is-yes"><span class="material-symbols-outlined">check</span>Als Betreuer dabei</button>
+<button type="submit" name="response" value="abgesagt" class="is-no"><span class="material-symbols-outlined">close</span>Nicht dabei</button>
+</div>
+</form>
+</div>
+<div class="tb-open-row">
 <span class="tb-datebox" style="--c:#1e6b34"><small>FEB</small><b>05</b></span>
 <div class="tb-open-main"><a href="./kalender__termin-7.html">Weihnachtsfeier</a><small>Fr, 05.02. · 18:30 Uhr</small></div>
 <form method="post" action="#" class="tb-myrsvp is-compact">
-<input type="hidden" name="_csrf" value="42bd3817326515edc5063b9c9bc71cf3c15e847b8717575696903dc0b30465b5"><input type="hidden" name="event" value="7"><input type="hidden" name="zurueck" value="dashboard">
+<input type="hidden" name="_csrf" value="511e4a8e5066afcadecde869d0fc51a711e4853dc18ad941fe6d5001d5b9e38a"><input type="hidden" name="event" value="7"><input type="hidden" name="zurueck" value="dashboard">
 <div class="tb-myrsvp-btns">
 <button type="submit" name="response" value="zugesagt" class="is-yes"><span class="material-symbols-outlined">check</span>Als Betreuer dabei</button>
 <button type="submit" name="response" value="abgesagt" class="is-no"><span class="material-symbols-outlined">close</span>Nicht dabei</button>
@@ -80,7 +91,7 @@
 <a class="tb-next" href="./kalender__termin-5.html">
 <span class="tb-datebox" style="--c:#e1000f"><small>JAN</small><b>16</b></span>
 <span class="tb-next-main"><b>Laternenumzug Vegesack</b><small>Vegesacker Marktplatz • 17:30 Uhr</small></span>
-<span class="tb-dot is-zugesagt" title="Zugesagt"></span></a>
+<span class="tb-dot is-offen" title="Offen"></span></a>
 <a class="tb-next" href="./kalender__termin-7.html">
 <span class="tb-datebox" style="--c:#1e6b34"><small>FEB</small><b>05</b></span>
 <span class="tb-next-main"><b>Weihnachtsfeier</b><small>Vereinsheim • 18:30 Uhr</small></span>
@@ -95,7 +106,7 @@
 <span class="tb-kicker">Vereinsvorstand</span>
 <h3>Willkommen im neuen Portal</h3>
 <p>Ab sofort findet ihr hier alle Termine, Noten und Neuigkeiten. Bitte einmal das Profil ausfüllen Zu- und Absagen direkt im Kalender Eure Stimmen im Notenarchiv</p>
-<small class="tb-muted">vor 6 Min. · Weiterlesen</small>
+<small class="tb-muted">gerade eben · Weiterlesen</small>
 </a>
 </div>
 </div>

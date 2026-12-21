@@ -21,10 +21,10 @@
 <div class="tb-tools">
 <button type="button" class="tb-ic" aria-label="Benachrichtigungen" aria-haspopup="true" data-dh0=""><span class="material-symbols-outlined">notifications</span></button>
 <a class="tb-ic" href="./profil.html" title="Profil bearbeiten" aria-label="Profil bearbeiten"><span class="material-symbols-outlined">account_circle</span></a>
-<form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="42bd3817326515edc5063b9c9bc71cf3c15e847b8717575696903dc0b30465b5"><button type="submit" class="tb-ic tb-out" title="Abmelden" aria-label="Abmelden"><span class="material-symbols-outlined">logout</span></button></form><button type="button" class="tb-burger" aria-label="Menü" aria-expanded="false" data-dh1=""><span class="material-symbols-outlined">menu</span></button>
+<form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="511e4a8e5066afcadecde869d0fc51a711e4853dc18ad941fe6d5001d5b9e38a"><button type="submit" class="tb-ic tb-out" title="Abmelden" aria-label="Abmelden"><span class="material-symbols-outlined">logout</span></button></form><button type="button" class="tb-burger" aria-label="Menü" aria-expanded="false" data-dh1=""><span class="material-symbols-outlined">menu</span></button>
 </div>
 </div><div class="tb-mob" hidden>
-<a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html" aria-current="page">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><h6>Konto</h6><a href="./profil.html">Profil bearbeiten</a><form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="42bd3817326515edc5063b9c9bc71cf3c15e847b8717575696903dc0b30465b5"><button type="submit" class="tb-red" title="Abmelden" aria-label="Abmelden">Abmelden</button></form></div></header>
+<a href="./dashboard.html">Dashboard</a><a href="./notenarchiv.html">Notenarchiv</a><a href="./kalender.html" aria-current="page">Kalender</a><a href="./medien-teilen.html">Fotos teilen</a><h6>Konto</h6><a href="./profil.html">Profil bearbeiten</a><form method="post" action="#" class="tb-logout"><input type="hidden" name="_csrf" value="511e4a8e5066afcadecde869d0fc51a711e4853dc18ad941fe6d5001d5b9e38a"><button type="submit" class="tb-red" title="Abmelden" aria-label="Abmelden">Abmelden</button></form></div></header>
 <div class="tb-main">
 <div class="tb-page">
 <header class="tb-pagehead">
@@ -36,9 +36,9 @@
 </header>
 
 <div class="tb-stats">
-<div class="tb-stat"><span>Zugesagt</span><b style="color:#1e6b34">2</b></div>
+<div class="tb-stat"><span>Zugesagt</span><b style="color:#1e6b34">3</b></div>
 <div class="tb-stat"><span>Abgesagt</span><b style="color:#b3000c">1</b></div>
-<div class="tb-stat"><span>Offen</span><b>5</b>
+<div class="tb-stat"><span>Offen</span><b>4</b>
 </div>
 <div class="tb-stat"><span>Betreuer</span><b>0</b><small class="tb-stat-s">8 Musiker eingeladen</small></div>
 </div>
@@ -54,15 +54,15 @@
 </div>
 <div id="tn-list"></div>
 <table hidden><tbody id="tn-src">
-<tr data-pid="2" data-role="musiker" data-g="Melodie" data-gs="1" data-i="Querflöte" data-s="aktiv" data-m="laenger_30_min" data-r="zugesagt">
-<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-zugesagt"><span class="material-symbols-outlined">check_circle</span></span><div><b>Becker, Anna</b>
+<tr data-pid="2" data-role="musiker" data-g="Melodie" data-gs="1" data-i="Querflöte" data-s="aktiv" data-m="laenger_30_min" data-r="offen">
+<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-offen"><span class="material-symbols-outlined">help</span></span><div><b>Becker, Anna</b>
 <small>Querflöte</small></div></div></td>
-<td data-label="Rückmeldung"><span class="tb-badge tb-badge-green">Zugesagt</span><small class="tb-muted">21.12. 10:29</small></td>
-</tr>
-<tr data-pid="7" data-role="musiker" data-g="Melodie" data-gs="1" data-i="Piccolo" data-s="aktiv" data-m="nein" data-r="offen">
-<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-offen"><span class="material-symbols-outlined">help</span></span><div><b>Hahn, Greta</b>
-<small>Piccolo · nicht marschfähig</small></div></div></td>
 <td data-label="Rückmeldung"><span class="tb-badge tb-badge-grey">Offen</span></td>
+</tr>
+<tr data-pid="7" data-role="musiker" data-g="Melodie" data-gs="1" data-i="Piccolo" data-s="aktiv" data-m="nein" data-r="zugesagt">
+<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-zugesagt"><span class="material-symbols-outlined">check_circle</span></span><div><b>Hahn, Greta <span class="tb-setby" title="Eingetragen von Marcel Jonas">(MJ)</span></b>
+<small>Piccolo · nicht marschfähig</small></div></div></td>
+<td data-label="Rückmeldung"><span class="tb-badge tb-badge-green">Zugesagt</span><small class="tb-muted">21.12. 10:52 · eingetragen von Marcel J.</small></td>
 </tr>
 <tr data-pid="1" data-role="musiker" data-g="Ohne Instrument" data-gs="99" data-i="Ohne Instrument" data-s="aktiv" data-m="laenger_30_min" data-r="offen">
 <td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-offen"><span class="material-symbols-outlined">help</span></span><div><b>Jonas, Marcel</b>
@@ -74,25 +74,25 @@
 <small>Kleine Trommel</small></div></div></td>
 <td data-label="Rückmeldung"><span class="tb-badge tb-badge-grey">Offen</span></td>
 </tr>
-<tr data-pid="4" data-role="musiker" data-g="Melodie" data-gs="1" data-i="Lyra" data-s="aktiv" data-m="bis_30_min" data-r="offen">
-<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-offen"><span class="material-symbols-outlined">help</span></span><div><b>Maier, Dirk</b>
+<tr data-pid="4" data-role="musiker" data-g="Melodie" data-gs="1" data-i="Lyra" data-s="aktiv" data-m="bis_30_min" data-r="zugesagt">
+<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-zugesagt"><span class="material-symbols-outlined">check_circle</span></span><div><b>Maier, Dirk <span class="tb-setby" title="Eingetragen von Marcel Jonas">(MJ)</span></b>
 <small>Lyra · bis 30 Min.</small></div></div></td>
-<td data-label="Rückmeldung"><span class="tb-badge tb-badge-grey">Offen</span></td>
+<td data-label="Rückmeldung"><span class="tb-badge tb-badge-green">Zugesagt</span><small class="tb-muted">21.12. 10:52 · eingetragen von Marcel J.</small></td>
 </tr>
 <tr data-pid="8" data-role="musiker" data-g="Schlagwerk" data-gs="2" data-i="Kleine Trommel" data-s="aktiv" data-m="laenger_30_min" data-r="abgesagt">
 <td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-abgesagt"><span class="material-symbols-outlined">cancel</span></span><div><b>Peters, Jan</b>
 <small>Kleine Trommel</small></div></div></td>
-<td data-label="Rückmeldung"><span class="tb-badge tb-badge-red">Abgesagt</span><small class="tb-muted">21.12. 10:29</small></td>
+<td data-label="Rückmeldung"><span class="tb-badge tb-badge-red">Abgesagt</span><small class="tb-muted">21.12. 10:52</small></td>
 </tr>
-<tr data-pid="5" data-role="musiker" data-g="Melodie" data-gs="1" data-i="Querflöte" data-s="aktiv" data-m="laenger_30_min" data-r="offen">
-<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-offen"><span class="material-symbols-outlined">help</span></span><div><b>Schulz, Eva</b>
+<tr data-pid="5" data-role="musiker" data-g="Melodie" data-gs="1" data-i="Querflöte" data-s="aktiv" data-m="laenger_30_min" data-r="zugesagt">
+<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-zugesagt"><span class="material-symbols-outlined">check_circle</span></span><div><b>Schulz, Eva</b>
 <small>Querflöte</small></div></div></td>
-<td data-label="Rückmeldung"><span class="tb-badge tb-badge-grey">Offen</span></td>
+<td data-label="Rückmeldung"><span class="tb-badge tb-badge-green">Zugesagt</span><small class="tb-muted">21.12. 10:52</small></td>
 </tr>
-<tr data-pid="6" data-role="musiker" data-g="Schlagwerk" data-gs="2" data-i="Große Trommel" data-s="aktiv" data-m="laenger_30_min" data-r="zugesagt">
-<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-zugesagt"><span class="material-symbols-outlined">check_circle</span></span><div><b>Wolf, Finn</b>
+<tr data-pid="6" data-role="musiker" data-g="Schlagwerk" data-gs="2" data-i="Große Trommel" data-s="aktiv" data-m="laenger_30_min" data-r="offen">
+<td data-label=""><div class="tb-person"><span class="tb-avatar tb-av-offen"><span class="material-symbols-outlined">help</span></span><div><b>Wolf, Finn</b>
 <small>Große Trommel</small></div></div></td>
-<td data-label="Rückmeldung"><span class="tb-badge tb-badge-green">Zugesagt</span><small class="tb-muted">21.12. 10:29</small></td>
+<td data-label="Rückmeldung"><span class="tb-badge tb-badge-grey">Offen</span></td>
 </tr>
 </tbody></table>
 </section>
