@@ -760,3 +760,15 @@ a.tb-newscard:focus-visible{outline:2px solid #1e4d8c;outline-offset:2px}
  .iv-table tr.is-low td:first-child{box-shadow:none}
  .iv-table tr.is-locked{background:repeating-linear-gradient(135deg,#fafafa 0 10px,#f3f4f5 10px 20px)}
 }
+/* Rechte-Matrix am Handy: eine Rolle zur Zeit */
+.mx-pick{display:none}
+@media (max-width:760px){
+ .mx-pick{display:grid;gap:6px;padding:14px 16px;border-bottom:1px solid #eef0f1;background:#f8f9fa}
+ .mx-pick label{font:700 12px Manrope,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5d6678}
+ .mx-pick select{font:700 16px Manrope,system-ui,sans-serif;padding:11px 12px;border:1px solid #c3c6d2;border-radius:8px;background:#fff;color:#0a1d37}
+ .tb-matrix{min-width:0}
+ .tb-matrix th:first-child,.tb-matrix td:first-child{min-width:0;position:static}
+ .tb-matrix [data-c]:not(.mx-on){display:none}
+ .tb-matrix td[data-c],.tb-matrix th[data-c]{width:42%;text-align:right}
+ .tb-matrix select{width:100%}
+}
